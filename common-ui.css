@@ -1,0 +1,52 @@
+/* 全站公共视觉以 origin-map 已验收稿为基准。 */
+.masthead {
+  left: 4.55vw;
+  right: 4.8vw;
+  top: 5.8vh;
+}
+
+.brand {
+  width: 11.65vw;
+}
+
+.main-nav {
+  flex-wrap: nowrap;
+  gap: 1.85vw;
+  justify-content: flex-end;
+}
+
+.main-nav button {
+  font-size: 1.55vw;
+  line-height: 1.15;
+  padding: .36em 1.05em;
+  white-space: nowrap;
+}
+
+.main-nav button:hover,
+.main-nav button[aria-current="true"] {
+  transform: none;
+}
+
+.water-motion {
+  filter: brightness(.65) saturate(.87);
+}
+
+@media (max-width: 760px), (orientation: portrait) {
+  .masthead {
+    left: 22px;
+    right: 22px;
+    top: 22px;
+  }
+
+  .brand {
+    width: 118px;
+  }
+
+  .main-nav {
+    gap: 7px;
+  }
+
+  .main-nav button {
+    font-size: 11px;
+  }
+}

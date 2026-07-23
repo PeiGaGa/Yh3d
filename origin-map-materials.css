@@ -1,0 +1,49 @@
+@import url("./origin-map-geometry.css");
+
+/* 提示框材质与箭头长度按参考图收口。 */
+.map-screen .map-pin,
+.map-screen .map-pin:hover {
+  background: #fdfefe;
+}
+
+.map-screen .faroe::before,
+.map-screen .inland::before,
+.map-screen .chile::before {
+  border-top-color: #fdfefe;
+}
+
+.map-screen .norway::before,
+.map-screen .ras::before,
+.map-screen .offshore::before {
+  border-bottom-color: #fdfefe;
+}
+
+@media (min-width: 761px) and (orientation: landscape) {
+  .map-screen .norway {
+    width: 7.44vw;
+  }
+
+  .map-screen .inland {
+    width: 10.12vw;
+  }
+
+  .map-screen .norway::before {
+    border-bottom-width: 1.03vw;
+  }
+
+  .map-screen .inland::before {
+    border-top-width: .72vw;
+  }
+
+  .map-screen .ras::before {
+    border-bottom-width: .93vw;
+  }
+
+  .map-screen .offshore::before {
+    border-bottom-width: .88vw;
+  }
+
+  .map-screen .chile::before {
+    border-top-width: .88vw;
+  }
+}

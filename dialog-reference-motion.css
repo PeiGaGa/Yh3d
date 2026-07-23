@@ -1,0 +1,7 @@
+@import url("./dialog-reference-quote.css");
+
+.detail-dialog:not(.system-dialog) .dialog-quote {
+  font-size: 14px;
+  margin-bottom: 30px;
+  padding: .32em 1em;
+}

@@ -1,0 +1,13 @@
+@import url("./dialog-reference-final.css");
+
+.detail-dialog:not(.system-dialog) .dialog-copy {
+  padding-top: 37px;
+}
+
+.detail-dialog:not(.system-dialog) .dialog-quote {
+  margin-bottom: 33px;
+}
+
+.detail-dialog:not(.system-dialog) .dialog-copy > p:last-child {
+  font-size: clamp(12.5px, 1.29vw, 18px);
+}

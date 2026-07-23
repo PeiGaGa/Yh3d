@@ -1,0 +1,333 @@
+{
+  "source": "C:\\Users\\yuans\\Documents\\Yh3d\\设计稿及功能\\连深海洋展厅互动屏·三文鱼鲜度竞速画面修改意见V2.docx",
+  "core_properties": {
+    "created": "2026-07-21T07:50:00Z",
+    "creator": "Data",
+    "lastModifiedBy": "bsqpsd",
+    "modified": "2026-07-21T09:43:10Z"
+  },
+  "track_revisions_enabled": true,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "style": "7",
+      "text": "连深海洋展厅互动屏·三文鱼鲜度竞速画面修改意见",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "初稿图示：",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "存在问题：",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "右侧柱状图中，各出口国配送时效数据错误，无事实依据。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "左侧地图中，物流链路图逻辑错误，不存在各国直达北、上、深的路线。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "调整方案：",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "用时间层级替代配送小时数。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "－点击“开始竞速”，显示“三文鱼鲜度层级”柱状图，从上到下，从长到短依次展开。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "－层级设计：",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "较长柱，标注：5—7+天，进口海运，常规冷链",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "稍长柱，标注：3—5天，进口空运，常规通道",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "中等长度柱，标注：48—72小时，进口空运，极速通道",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "极短柱，标注：24小时，“苏海1号”养殖工船，深远海直接上岸",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "地图路线调整为“货源地 → 国内口岸 → 消费市场”的真实逻辑。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "修改初稿的暗蓝色点阵世界地图，将中国调整到最右位置。地图上，蓝色光点标示“法罗群岛”“挪威”；绿色光点标示“智利”“澳大利亚”“加拿大”；橙色光点标示“「苏海1号」养殖工船”。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "点击“开始竞速”后，从蓝色光点拉出虚线标示法罗群岛和挪威的“欧洲中转模式”（弹出字标注模式信息），中转节点用菱形标记，随着虚线延长抵达终端市场，虚线颜色从起点到终点逐渐变灰：",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "法罗群岛和挪威的欧洲中转模式（左上角蓝色字标注）：",
+      "insertions": [
+        "（",
+        "左",
+        "上角",
+        "蓝色",
+        "字",
+        "标注",
+        "）"
+      ],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "从法罗群岛、挪威分别拉弧线虚线到欧洲版图（法罗群岛拉到“布鲁塞尔”，挪威拉到“阿姆斯特丹”）→ 节点1：欧洲枢纽中转空运 → 分别从布鲁塞尔和阿姆斯特丹拉虚线弧线到中国版图（弹出字标示：“跨境空运10h+”） → 中国版图整体点亮（代表抵达中国市场）节点2: 中国口岸清关 → 虚线向全国拉箭头扩散渐隐 → 节点3：抵达国内市场",
+      "insertions": [
+        "中国",
+        "版图整体",
+        "点亮",
+        "（",
+        "代表",
+        "抵达",
+        "中国市场",
+        "）"
+      ],
+      "deletions": [
+        "（弹出字标示：“",
+        "跨境空运10h+",
+        "”）",
+        "节点2: 中国口岸清关",
+        "→",
+        "虚线向全国",
+        "拉箭头",
+        "扩散渐隐",
+        "→",
+        "节点3",
+        "：",
+        "抵达国内市场"
+      ],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "点击“开始竞速”后，从绿色光点拉绿色虚线标示智利、澳大利亚、加拿大的“跨洋跨洋直飞/中转模式”（弹出字标注模式信息），中转节点用菱形标记，虚线颜色从起点到终点逐渐变灰：",
+      "insertions": [
+        "跨洋"
+      ],
+      "deletions": [
+        "跨",
+        "洋",
+        "/",
+        "中",
+        "转"
+      ],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "智利、澳大利亚、加拿大的跨洋境直飞/中转模式（左上角绿色字标注）：",
+      "insertions": [
+        "洋",
+        "（",
+        "左",
+        "上角",
+        "绿色",
+        "字",
+        "标注）"
+      ],
+      "deletions": [
+        "境",
+        "/中转"
+      ],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "－从智利、澳大利亚、加拿大分别拉弧线虚线到中国版图 （智利弧线旁标注“跨洋中转”；澳大利亚弧线旁标注“直飞”；加拿大弧线旁标注“直飞”）→ 中国版图整体点亮（代表抵达中国市场）节点1：中国口岸清关 → 虚线向全国拉箭头扩散渐隐 → 节点2：抵达国内市场",
+      "insertions": [
+        "中国版图",
+        "整体点亮",
+        "（",
+        "代表",
+        "抵达",
+        "中国",
+        "市场）"
+      ],
+      "deletions": [
+        "（",
+        "智利弧线旁标注“",
+        "跨",
+        "洋",
+        "中",
+        "转",
+        "”",
+        "；澳大利亚弧线",
+        "旁",
+        "标注“",
+        "直飞",
+        "”；加拿大弧线旁标注“",
+        "直飞",
+        "”",
+        "）",
+        "节点1：中国口岸清关",
+        "→",
+        "虚线向全国",
+        "拉箭头",
+        "扩散渐隐",
+        "→",
+        "节点2",
+        "：",
+        "抵达国内市场"
+      ],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "点击“开始竞速”后，从橙色光点拉鲜橙色虚线上岸标示工船从国内海域直接送鱼上岸的“工船直达模式”（弹出字标注模式信息），这种模式下没有中转节点，从船上直接运输上岸抵达国内市场，虚线从起点到终点路径极短，颜色几乎没有变化：",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "「苏海1号」的工船直达模式（左上角橙色字标注）：",
+      "insertions": [
+        "（",
+        "左上角",
+        "橙色字",
+        "标注",
+        "）"
+      ],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "－从黄海海域的「苏海1号」工船拉虚线弧线到岸上 （大概在山东位置，弧线旁标注“起捕即完成船载初加工，运输船送鱼上岸完成精深加工”）→ 中国版图整体点亮（代表抵达中国市场）节点1：抵达国内市场。",
+      "insertions": [
+        "中国版图",
+        "整体",
+        "点亮",
+        "（",
+        "代表",
+        "抵达",
+        "中国市场",
+        "）"
+      ],
+      "deletions": [
+        "（大概在山东位置，",
+        "弧线",
+        "旁",
+        "标注“起捕即完成船载初加工，运输船送鱼上岸完成精深加工”",
+        "）",
+        "节点1",
+        "：",
+        "抵达国内市场"
+      ],
+      "comment_ids": []
+    }
+  ],
+  "comments": [],
+  "footnotes": [],
+  "endnotes": [],
+  "media": [
+    {
+      "name": "word/media/",
+      "bytes": 0
+    },
+    {
+      "name": "word/media/image1.png",
+      "bytes": 3000649,
+      "width": 2994,
+      "height": 1422,
+      "format": "PNG"
+    },
+    {
+      "name": "word/media/image2.jpeg",
+      "bytes": 176802,
+      "width": 1486,
+      "height": 728,
+      "format": "JPEG"
+    }
+  ]
+}

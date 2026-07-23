@@ -1,0 +1,29 @@
+@import url("./dialog-reference-base.css");
+
+/* 参考图中的法罗群岛弹框：相对视口中心向下、向右校准。 */
+.detail-dialog:not(.system-dialog)[open] {
+  transform: translate(2px, 17px);
+}
+
+.detail-dialog:not(.system-dialog) .dialog-copy {
+  padding-top: 38px;
+}
+
+.detail-dialog:not(.system-dialog) .dialog-copy h2 {
+  margin-bottom: 24px;
+}
+
+.detail-dialog:not(.system-dialog) .dialog-quote {
+  margin-bottom: 34px;
+}
+
+.detail-dialog:not(.system-dialog) .dialog-copy > p:last-child {
+  font-size: clamp(13px, 1.34vw, 20px);
+  line-height: 1.72;
+}
+
+@media (max-width: 760px), (orientation: portrait) {
+  .detail-dialog:not(.system-dialog)[open] {
+    transform: none;
+  }
+}

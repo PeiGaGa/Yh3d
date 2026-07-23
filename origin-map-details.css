@@ -1,0 +1,70 @@
+@import url("./origin-map-layout.css");
+
+/* 清除旧版伪元素残留，保留单一地图信标。 */
+.map-screen .map-pin::before {
+  background: transparent;
+  border: 0;
+  border-left: .52vw solid transparent;
+  border-right: .52vw solid transparent;
+  border-radius: 0;
+  bottom: auto;
+  box-shadow: none;
+  height: 0;
+  top: auto;
+  width: 0;
+}
+
+.map-screen .faroe::before,
+.map-screen .inland::before,
+.map-screen .chile::before {
+  border-top: .68vw solid rgba(250, 253, 255, .97);
+  bottom: auto;
+  top: calc(100% - 1px);
+}
+
+.map-screen .norway::before,
+.map-screen .ras::before,
+.map-screen .offshore::before {
+  border-bottom: .68vw solid rgba(250, 253, 255, .97);
+  bottom: calc(100% - 1px);
+  top: auto;
+}
+
+@media (min-width: 761px) and (orientation: landscape) {
+  #app[data-current-screen="origin-map"] .main-nav button {
+    padding-left: 1.05em;
+    padding-right: 1.05em;
+  }
+
+  .map-screen .faroe,
+  .map-screen .chile {
+    --marker-gap: 2.1vw;
+  }
+
+  .map-screen .norway,
+  .map-screen .ras {
+    --marker-gap: 2.25vw;
+  }
+
+  .map-screen .offshore {
+    --marker-gap: 1.75vw;
+  }
+
+  .map-screen .faroe::after,
+  .map-screen .chile::after {
+    top: calc(100% + .69vw);
+  }
+
+  .map-screen .norway::after,
+  .map-screen .ras::after {
+    top: -3.66vw;
+  }
+
+  .map-screen .offshore::after {
+    top: -3.16vw;
+  }
+}
+
+.map-screen .chile {
+  top: 79.6%;
+}

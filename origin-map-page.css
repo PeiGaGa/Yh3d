@@ -1,0 +1,6 @@
+@import url("./origin-map-materials.css");
+
+/* 仅压暗动态水面；地图、导航与提示标记保持设计稿亮度。 */
+#app[data-current-screen="origin-map"] .water-motion {
+  filter: brightness(.65) saturate(.87);
+}

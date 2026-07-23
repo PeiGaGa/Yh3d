@@ -1,0 +1,23 @@
+@import url("./dialog-reference-motion.css");
+
+.detail-dialog:not(.system-dialog)[open] {
+  animation: dialog-reference-in .28s ease-out;
+}
+
+@keyframes dialog-reference-in {
+  from {
+    opacity: 0;
+    transform: translate(2px, 17px) scale(.94);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(2px, 17px) scale(1);
+  }
+}
+
+@media (max-width: 760px), (orientation: portrait) {
+  .detail-dialog:not(.system-dialog)[open] {
+    animation: none;
+  }
+}

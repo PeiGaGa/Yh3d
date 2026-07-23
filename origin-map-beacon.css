@@ -1,0 +1,40 @@
+@property --beacon-opacity {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: .42;
+}
+
+/* 闪光点严格保持两层：半透明外圆 + 纯白核心。 */
+.map-screen .map-pin::after {
+  --beacon-opacity: .42;
+  animation: map-beacon-two-circle 1.85s ease-in-out infinite;
+  background:
+    radial-gradient(
+      circle,
+      #fff 0 16%,
+      rgba(151, 184, 221, var(--beacon-opacity)) 17% 100%
+    );
+  border: 0;
+  box-shadow: none;
+}
+
+@keyframes map-beacon-two-circle {
+  0%,
+  100% {
+    --beacon-opacity: .3;
+    transform: translateX(-50%) scale(.94);
+  }
+
+  50% {
+    --beacon-opacity: .52;
+    transform: translateX(-50%) scale(1.04);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .map-screen .map-pin::after {
+    --beacon-opacity: .42;
+    animation: none;
+    transform: translateX(-50%);
+  }
+}

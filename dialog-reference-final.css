@@ -1,0 +1,18 @@
+@import url("./dialog-reference-tuned.css");
+
+.detail-dialog:not(.system-dialog) .dialog-copy {
+  padding-left: 27px;
+  padding-right: 27px;
+}
+
+.detail-dialog:not(.system-dialog) .dialog-copy > p:last-child {
+  font-size: clamp(12px, 1.24vw, 18px);
+  line-height: 1.78;
+}
+
+@media (max-width: 760px), (orientation: portrait) {
+  .detail-dialog:not(.system-dialog) .dialog-copy {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+}

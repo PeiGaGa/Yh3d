@@ -1,0 +1,1145 @@
+{
+  "source": "C:\\Users\\yuans\\Documents\\Yh3d\\设计稿及功能\\交互内容文字信息.docx",
+  "core_properties": {
+    "created": "2026-01-16T18:12:00Z",
+    "creator": "Annios Gao",
+    "lastModifiedBy": "bsqpsd",
+    "modified": "2026-07-23T09:44:03Z",
+    "revision": "6"
+  },
+  "track_revisions_enabled": false,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "封面页",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "起源与环境、系统与技术、可持续性审计、品质与未来",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Origin & Environment | Systems & Technology | Sustainability Audit | Quality & Future",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "三文鱼养殖的“革命之路”",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The \"Revolutionary Path\" of Salmon Aquaculture",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "第一部分（起源与环境）",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Part I: Origin & Environment",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "我们从哪里养鱼？",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Where Do We Farm Our Fish?",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "法罗群岛、挪威峡湾、智利、中国内陆冷水、陆基循环水养殖场、中国深远海",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The Faroe Islands, Norwegian Fjords, Chile, Inland Coldwater in China, Land-Based RAS Facilities, China's Deep-Sea Waters",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "法罗群岛：“向天然借一片海”；海水冰冷清澈、温度常年稳定，峡湾地形提供天然避风港，水体交换良好。但地处偏远北大西洋，风暴频繁，冬季日照极短，网箱作业受恶劣海况影响大。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The Faroe Islands: \"Borrowing a Sea from Nature\"",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Cold, clear waters with stable year-round temperatures; fjord topography provides natural sheltered harbors and good water exchange. However, the remote North Atlantic location brings frequent storms, extremely short winter daylight, and cage operations are heavily impacted by severe sea conditions.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "挪威峡湾：“向天然借一片海”； 寒暖流交汇带来富氧海水，冬季不封冻，水流湍急且水温偏低。但峡湾水体相对封闭，海水自净能力有限，高密度养殖区易出现底层有机物堆积和局部富营养化。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Norwegian Fjords: \"Borrowing a Sea from Nature\"",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The convergence of cold and warm currents brings oxygen-rich seawater; the fjords remain ice-free in winter, with strong currents and consistently low temperatures. Yet the relatively enclosed fjord basins have limited self-purification capacity—high-density farming zones are prone to organic accumulation on the seabed and localized eutrophication.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "智利：“向天然借一片海”；受秘鲁寒流影响海水冷凉，南部峡湾水域开阔、水质纯净。但厄尔尼诺现象常导致海水异常升温，且部分养殖区受赤潮频发威胁，严重时可致大面积死亡。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Chile: \"Borrowing a Sea from Nature\"",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Influenced by the Humboldt Current, the waters are cool and cold; the southern fjord region offers open expanses and pristine water quality. But El Niño events frequently cause anomalous warming, and some farming areas face recurring harmful algal blooms (red tides), which in severe cases can lead to mass mortality.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "中国内陆冷水：“借高原一湖冷水，育一片鳟”。极致利用本土资源。利用高原独特的冷水资源（水温低），在湖泊、水库中进行HDPE网箱养殖，主要养殖虹鳟。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Inland Coldwater in China: \"Drawing Cold Water from Highland Lakes to Farm Trout\"",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "A model of localized resource optimization. Leveraging the unique coldwater resources of plateau regions, HDPE net-pen aquaculture is carried out in lakes and reservoirs, primarily farming rainbow trout.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "陆基循环水养殖场：“在车间里，精确复制海洋”。在沿海或内陆建设大型工厂，通过循环水养殖系统，人工控制水温、水质，不受外部海域自然条件制约。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Land-Based RAS Facilities: \"Replicating the Ocean with Precision, Indoors\"",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Large-scale facilities built along the coast or inland, employing recirculating aquaculture systems (RAS) to artificially control water temperature and quality—free from the constraints of natural sea conditions.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "中国深远海：“驶向深蓝，耕海牧渔”；黄海冷水团夏季底层水温稳定在10℃以下，可解决三文鱼养殖的度夏问题；海域开阔、水深超40米，水质洁净，远离近岸污染。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "China's Deep-Sea Waters: \"Sailing into the Blue, Farming the Ocean\"",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The Yellow Sea Cold Water Mass maintains stable bottom-water temperatures below 10°C in summer, effectively solving the challenge of salmon farming during the hot season. With open waters exceeding 40 meters in depth and pristine water quality far from coastal pollution, this is where we set our course.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "第二部分（系统与技术）",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Part II: Systems & Technology",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "我们如何养鱼？",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "How Do We Farm Our Fish?",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "海水网箱、淡水网箱、陆基循环水系统、深远海养殖工船",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Sea Cages, Freshwater Cages, Land-Based RAS, Deep-Sea Aquaculture Vessels",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "传统海水网箱：开放式网箱结构，与外部水体直接交换，受风浪、赤潮、病原影响大。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Conventional Sea Cages: Open-net structures with direct water exchange with the external environment. Highly vulnerable to waves, storms, algal blooms (red tides), and pathogen ingress.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "淡水网箱系统：环保型网箱材料、智能投饵系统。依赖高原冷水湖泊，水体交换慢，养殖体量受限，易滋生病害；且夏季表层水温可能升高，影响存活。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Freshwater Cage Systems: Eco-friendly cage materials and intelligent feeding systems. Reliant on highland coldwater lakes, where water exchange is slow, farming capacity is limited, and disease risks are elevated. Summer surface warming can also compromise stock survival.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "陆基循环水系统：在沿海或内陆建设大型工厂，通过循环水养殖系统，人工控制水温、水质，但能耗极高（水温控制系统和水质净化处理系统），是“用能源换空间和环境”的典型。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Land-Based RAS: Large-scale facilities built along the coast or inland, employing recirculating aquaculture systems (RAS) to artificially control water temperature and quality. However, energy consumption is extremely high (due to temperature regulation and water purification systems)—a classic case of \"trading energy for space and environmental control.\"",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "深远海工船养殖系统：既拥有封闭式养殖舱、可精准控制溶氧（液氧+制氧机双系统），实现水体循环；又像传统养殖一样，直接、免费地利用天然低温海水作为基础水源和温度调节器，极大降低了能源成本；且可有效躲避台风，并始终追寻温度适宜的优质水域，这是所有固定设施无法比拟的。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Deep-Sea Aquaculture Vessel System: This system combines the best of both worlds. It features enclosed containment tanks with dual oxygenation systems (liquid oxygen + on-board oxygen generators) for precise dissolved-oxygen control and water recirculation. At the same time, like traditional net-pen farming, it draws directly and cost-free on natural deep-sea cold water as its primary water source and thermal regulator—dramatically reducing energy costs. Moreover, the vessel can actively avoid typhoons and continuously navigate to optimal temperature zones. This mobility is an advantage that no fixed facility can match.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "第三部分（可持续性审计）",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Part Ⅲ: Sustainability Audit",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "小字：病害防控、生态影响、空间占用、种群污染",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Disease & Parasite Control, Ecological Impact, Space Footprint, Genetic Pollution",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "维度：病害与寄生虫防控",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Dimension: Disease & Parasite Control",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "海水网箱：过度依赖抗生素等药物、物理处理，与野生鱼类接触，海虱病、寄生虫问题突出。一颗星",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Sea Cages: Heavy reliance on antibiotics and chemical/mechanical treatments; direct contact with wild fish populations; chronic sea lice and parasite infestations. ★",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "淡水网箱：过度依赖抗生素等药物，与野生鱼类接触，存在与本地物种交叉感染风险。两颗星",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Freshwater Cages: Heavy reliance on antibiotics and chemical treatments; contact with wild fish; risk of cross-infection with native species. ★★",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "陆基循环水系统：严格隔离防疫，但系统内一旦染病传播极快，且用药、消杀极易造成水处理系统崩溃。三颗星",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Land-Based RAS: Strict biosecurity through physical isolation, but once an outbreak occurs, pathogens spread rapidly within the system. Moreover, the use of medications and disinfectants carries a high risk of collapsing the water treatment system. ★★★",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "深远海养殖工船：物理隔离+源头洁净。深海冷水病原极少，加上封闭系统，构成 “双重屏障”。四颗星",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Deep-Sea Aquaculture Vessel: Physical isolation combined with pristine source waters. Pathogens are extremely scarce in deep-sea cold waters, and the enclosed containment system adds a second layer of protection—forming a \"dual barrier.\" ★★★★",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "维度：水体污染与生态影响",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Dimension: Water Pollution & Ecological Impact",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "海水网箱：开放式排放，残饵粪便直接进入周边水域。一颗星",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Sea Cages: Open-water discharge. Uneaten feed and feces are released directly into surrounding waters. ★",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "淡水网箱：开放式排放，残饵粪便直接进入周边水域。一颗星",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Freshwater Cages: Open-water discharge. Uneaten feed and feces are released directly into surrounding waters. ★",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "陆基循环水系统：隔绝污染，但集中处理废弃物，需解决陆域污染。三颗星",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Land-Based RAS: Pollution is contained, yet waste must be centrally treated—posing a challenge to land-based waste management. ★★★",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "深远海养殖工船：废物全收集。粪便残饵被收集、脱水，可作为优质有机肥“反哺陆地”，实现真正的陆海循环。四颗星",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Deep-Sea Aquaculture Vessel: Full waste collection. Feces and uneaten feed are collected, dewatered, and can be converted into high-quality organic fertilizer to \"feed back to the land\"—achieving a true land-sea circular economy. ★★★★",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "维度：养殖空间与土地/海岸线占用",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Dimension: Space Footprint & Land/Coastline Occupation",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "海水网箱：依赖特定海域，空间竞争激烈。两颗星",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Sea Cages: Dependent on specific sea areas, with intense spatial competition among various users. ★★",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "淡水网箱：利用内陆湖泊，但与旅游、饮水等功能可能存在冲突。两颗星",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Freshwater Cages: Utilize inland lakes, but may conflict with tourism, drinking water supply, and other uses. ★★",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "陆基循环水系统：集约利用陆地，但不占用海洋空间，依赖沿海工业用地。三颗星",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Land-Based RAS: Intensively use land while occupying no marine space—yet reliant on coastal industrial zones. ★★★",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "深远海养殖工船：不占耕地、不争淡水，利用远海资源，拓展了国家“海上粮仓”的边界。四颗星",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Deep-Sea Aquaculture Vessel: Occupies no farmland, consumes no freshwater. It unlocks the potential of offshore resources and extends the frontier of the nation's \"Blue Granary.\" ★★★★",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "维度：野生种群遗传污染（逃逸风险）",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Dimension: Genetic Pollution of Wild Stocks (Escape Risk)",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "海水网箱：风暴、船撞导致逃逸事件频发，养殖鱼与野生鱼杂交，污染基因库。两颗星",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Sea Cages: Frequent escapes caused by storms and vessel collisions; farmed fish interbreed with wild populations, contaminating the gene pool. ★★",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "淡水网箱：洪水、网破可能导致逃逸，影响本地土著鱼类。三颗星",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Freshwater Cages: Floods and net tears may lead to escapes, affecting native fish species. ★★★",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "陆基循环水系统：逃逸风险极低，养殖车间相当于“生物安全堡垒”。四颗星",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Land-Based RAS: Escape risk is extremely low—the farming facility essentially functions as a \"biosecurity fortress.\" ★★★★",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "深远海养殖工船：封闭舱体+移动避灾，逃逸风险近乎为零。四颗星",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Deep-Sea Aquaculture Vessel: Enclosed containment tanks combined with mobile storm avoidance make the escape risk nearly zero. ★★★★",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "第四部分（品质与未来）",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Part IV: Quality & Future",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "“我们得到了什么？”",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "\"What Do We Bring to the Table?\"",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "从源头到餐桌的鲜度竞速",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "The Freshness Race from Source to Table",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "法罗群岛、挪威、智利、澳大利亚、加拿大、“苏海1号”养殖工船",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Faroe Islands, Norway, Chile, Australia, Canada, Suhai-1 Aquaculture Vessel",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "欧洲中转模式",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "European Hub‑and‑Spoke Model",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "跨洋直飞模式",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Transoceanic Direct‑Flight Model",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "工船直达模式",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Vessel‑to‑Shore Direct Model",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "以三文鱼“从卵到店”的完整旅程，定义中国智造鲜食的新标准",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Charting the complete journey of salmon \"from egg to plate,\" redefining the standard of fresh, premium seafood — crafted with Chinese innovation.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "鱼卵孵化",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "在模拟自然环境的淡水培育基地里，三文鱼苗破卵而出。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Egg Incubation",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Salmon hatch in freshwater hatcheries that mimic natural conditions.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "幼苗培育",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "孵化后的鱼苗被转入更大的淡水池，喂食高营养开口料，为海水驯化做好准备。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Fry Rearing",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "The fry are transferred to larger freshwater tanks and fed high‑nutrition starter diets, preparing for seawater acclimation.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "海水盐化",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "鱼苗被转移至盐化基地，经过渐进式盐度调节，逐步适应海水环境，为未来的远航做好准备。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Smoltification",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Fry are moved to smoltification facilities, where gradual salinity adjustment conditions them for life at sea.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "深远海船养",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "盐化后的鱼苗登上“苏海1号”，被转运至辽阔的深远海，进入游弋式舱养模式。工船常年根据水温变化选择适宜海域锚泊作业。鱼群从陆基孵化，到在船上长大至商品鱼标准，历时近2年，即将迎来收获。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Deep‑Sea Vessel Grow‑Out",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Smolts are loaded aboard the Suhai‑1 and transported to deep‑sea waters for cruising vessel‑based containment aquaculture. The vessel follows optimal temperature zones year‑round. From hatchery to harvest‑ready fish, the journey spans nearly two years.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "出鱼与初加工",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "肥美的成鱼迎来起捕后即刻在船上完成初加工，当日便可转运至岸基精深加工厂。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Harvest & Primary Processing",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Adult fish are harvested and processed onboard the same day, then transferred to shore‑based processing facilities.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "精深加工与分销",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "刺身、鱼排、烟熏三文鱼等精深加工产品通过冷链网络分销全国，走完从鱼卵到餐桌的完整旅程。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Value‑Added Processing & Distribution",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Sashimi‑grade fillets, portions, smoked salmon, and other value‑added products are distributed nationwide via cold‑chain networks—completing the full journey from egg to plate.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "三文鱼养殖的革命之路",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "The Revolutionary Path of Salmon Aquaculture",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "从“依赖先天环境的海洋围栏”（传统海水养殖），到“因地制宜的开拓者”（陆地淡水网箱养殖），到“在陆地上模拟海洋的巨池”（近海陆地车间养殖），再到“深远海游弋的现代化养殖工厂”（养殖工船），人类一步步突破地理与生态限制，实现可持续、高品质的三文鱼生产。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "From \"sea pens dependent on nature's endowment\" (conventional sea cage farming) , to \"pioneers adapting to local conditions\" (inland freshwater cage farming) , to \"mammoth indoor tanks that replicate the ocean on land\" (coastal land-based RAS facilities) , to \"modern factories roaming the deep sea\" (aquaculture vessels). Humanity has steadily broken through geographic and ecological barriers to achieve sustainable, high-quality salmon production.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "三文鱼养殖的未来蓝图",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "The Blueprint for the Future of Salmon Aquaculture",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "按下“中国方案”按钮，画面展示：",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Press the \"China Solution\" button to explore:",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "保障粮食安全：在大食物观战略下，向海洋要食物，提供优质蛋白的“中国来源”。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Ensuring Food Security: Under the broader \"Greater Food\" approach, we turn to the ocean for food — delivering a \"China-sourced\" supply of premium protein.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "科技引领产业：工船模式是可复制的“中国模型”，未来可应用于其他深远海物种养殖。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Technology-Led Industry: The aquaculture vessel model is a replicable \"China Model,\" with future applications for farming other deep-sea species.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "重塑海洋经济：从“近岸”走向“深蓝”，引领第六次海水养殖浪潮。",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    },
+    {
+      "type": "paragraph",
+      "style": "34",
+      "text": "Reshaping the Marine Economy: From \"nearshore\" to \"deep blue,\" we are spearheading the sixth wave of marine aquaculture transformation.",
+      "insertions": [],
+      "deletions": [],
+      "comment_ids": []
+    }
+  ],
+  "comments": [],
+  "footnotes": [],
+  "endnotes": [],
+  "media": []
+}

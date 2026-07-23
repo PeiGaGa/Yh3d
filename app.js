@@ -20,7 +20,7 @@ const order = ['home', 'origin-intro', 'origin-map', 'system-intro', 'system', '
 const mapDialogOrder = ['faroe', 'norway', 'inland', 'ras', 'offshore', 'chile'];
 const systemDialogOrder = ['sea-cage', 'fresh-cage', 'land-ras', 'ship'];
 const auditTechnologyOrder = ['sea', 'fresh', 'land', 'ship'];
-const journeyOrder = ['egg', 'grow', 'sea'];
+const journeyOrder = ['egg', 'grow', 'smolt', 'vessel', 'harvest', 'distribution'];
 const state = {
   section: 'home',
   dialog: null,

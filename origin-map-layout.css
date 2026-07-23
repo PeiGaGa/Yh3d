@@ -1,0 +1,277 @@
+/* 起源地图：按 1920 × 960 设计稿的空间关系与标记细节还原。 */
+#app[data-current-screen="origin-map"] .masthead {
+  left: 4.55vw;
+  right: 4.8vw;
+  top: 5.8vh;
+}
+
+#app[data-current-screen="origin-map"] .brand {
+  width: 11.65vw;
+}
+
+#app[data-current-screen="origin-map"] .main-nav {
+  gap: 1.85vw;
+}
+
+#app[data-current-screen="origin-map"] .main-nav button {
+  font-size: 1.55vw;
+  line-height: 1.15;
+  padding: .36em .95em;
+}
+
+#app[data-current-screen="origin-map"] .main-nav button:hover,
+#app[data-current-screen="origin-map"] .main-nav button[aria-current="true"] {
+  transform: none;
+}
+
+.map-screen {
+  align-items: start;
+  justify-items: center;
+  overflow: hidden;
+  padding: 0;
+}
+
+.map-screen .map-wrap {
+  left: 50%;
+  margin: 0;
+  max-width: none;
+  min-width: 0;
+  position: absolute;
+  top: 20.85vh;
+  transform: translateX(-50%);
+  width: 72vw;
+}
+
+.map-screen .map-wrap > img {
+  filter: none;
+  width: 100%;
+}
+
+.map-screen > .page-next {
+  display: none;
+}
+
+.map-screen .map-pin {
+  --beacon-size: 2.82vw;
+  --marker-gap: 1.4vw;
+  background: rgba(250, 253, 255, .97);
+  border: 1px solid rgba(220, 235, 247, .92);
+  border-radius: .42vw;
+  box-shadow: 0 .45vw 1.15vw rgba(0, 19, 74, .34);
+  color: #174a82;
+  font-size: 1.34vw;
+  font-weight: 400;
+  line-height: 1.35;
+  overflow: visible;
+  padding: .34em .7em;
+  position: absolute;
+  transition: none;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+.map-screen .map-pin:hover {
+  background: rgba(250, 253, 255, .97);
+  color: #174a82;
+}
+
+.map-screen .map-pin::before {
+  border-left: .52vw solid transparent;
+  border-right: .52vw solid transparent;
+  content: "";
+  height: 0;
+  left: 50%;
+  position: absolute;
+  transform: translateX(-50%);
+  width: 0;
+  z-index: 2;
+}
+
+.map-screen .map-pin::after {
+  animation: map-beacon-pulse 1.85s cubic-bezier(.15, .62, .32, 1) infinite;
+  background:
+    radial-gradient(
+      circle,
+      #fff 0 15%,
+      rgba(238, 249, 255, .98) 16% 25%,
+      rgba(144, 180, 222, .72) 27% 57%,
+      rgba(93, 132, 181, .46) 59% 100%
+    );
+  border: 1px solid rgba(209, 234, 255, .42);
+  border-radius: 50%;
+  content: "";
+  height: var(--beacon-size);
+  left: 50%;
+  position: absolute;
+  transform: translateX(-50%);
+  width: var(--beacon-size);
+  z-index: 1;
+}
+
+.map-screen .faroe,
+.map-screen .inland,
+.map-screen .chile {
+  transform: translate(-50%, calc(-100% - var(--marker-gap)));
+}
+
+.map-screen .faroe:hover,
+.map-screen .inland:hover,
+.map-screen .chile:hover {
+  transform: translate(-50%, calc(-100% - var(--marker-gap)));
+}
+
+.map-screen .faroe::before,
+.map-screen .inland::before,
+.map-screen .chile::before {
+  border-top: .68vw solid rgba(250, 253, 255, .97);
+  top: calc(100% - 1px);
+}
+
+.map-screen .faroe::after,
+.map-screen .inland::after,
+.map-screen .chile::after {
+  top: calc(100% - .01vw);
+}
+
+.map-screen .norway,
+.map-screen .ras,
+.map-screen .offshore {
+  transform: translate(-50%, var(--marker-gap));
+}
+
+.map-screen .norway:hover,
+.map-screen .ras:hover,
+.map-screen .offshore:hover {
+  transform: translate(-50%, var(--marker-gap));
+}
+
+.map-screen .norway::before,
+.map-screen .ras::before,
+.map-screen .offshore::before {
+  border-bottom: .68vw solid rgba(250, 253, 255, .97);
+  bottom: calc(100% - 1px);
+}
+
+.map-screen .norway::after,
+.map-screen .ras::after,
+.map-screen .offshore::after {
+  top: -2.81vw;
+}
+
+.map-screen .faroe {
+  left: 58.1%;
+  top: 6.1%;
+}
+
+.map-screen .norway {
+  left: 63%;
+  top: 6.7%;
+}
+
+.map-screen .inland {
+  left: 40.5%;
+  top: 23.8%;
+}
+
+.map-screen .ras {
+  left: 38.3%;
+  top: 31.8%;
+}
+
+.map-screen .offshore {
+  left: 50.1%;
+  top: 46.3%;
+}
+
+.map-screen .chile {
+  left: 90.2%;
+  top: 79.1%;
+}
+
+.map-screen .norway::after { animation-delay: -.28s; }
+.map-screen .inland::after { animation-delay: -.61s; }
+.map-screen .ras::after { animation-delay: -.93s; }
+.map-screen .offshore::after { animation-delay: -1.21s; }
+.map-screen .chile::after { animation-delay: -1.53s; }
+
+@keyframes map-beacon-pulse {
+  0% {
+    box-shadow:
+      0 0 .75vw rgba(213, 239, 255, .72),
+      0 0 0 0 rgba(193, 227, 255, .65);
+    filter: brightness(1.08);
+  }
+  70% {
+    box-shadow:
+      0 0 .9vw rgba(213, 239, 255, .58),
+      0 0 0 1.35vw rgba(193, 227, 255, 0);
+    filter: brightness(1);
+  }
+  100% {
+    box-shadow:
+      0 0 .75vw rgba(213, 239, 255, .5),
+      0 0 0 1.35vw rgba(193, 227, 255, 0);
+    filter: brightness(1.08);
+  }
+}
+
+@media (max-width: 760px), (orientation: portrait) {
+  #app[data-current-screen="origin-map"] .masthead {
+    left: 22px;
+    right: 22px;
+    top: 22px;
+  }
+
+  #app[data-current-screen="origin-map"] .brand {
+    width: 118px;
+  }
+
+  #app[data-current-screen="origin-map"] .main-nav {
+    gap: 7px;
+  }
+
+  #app[data-current-screen="origin-map"] .main-nav button {
+    font-size: 11px;
+  }
+
+  .map-screen .map-wrap {
+    top: 24vh;
+    width: max(760px, 112vw);
+  }
+
+  .map-screen .map-pin {
+    --beacon-size: 28px;
+    --marker-gap: 14px;
+    border-radius: 4px;
+    font-size: 13px;
+  }
+
+  .map-screen .map-pin::before {
+    border-left-width: 5px;
+    border-right-width: 5px;
+  }
+
+  .map-screen .faroe::before,
+  .map-screen .inland::before,
+  .map-screen .chile::before {
+    border-top-width: 7px;
+  }
+
+  .map-screen .norway::before,
+  .map-screen .ras::before,
+  .map-screen .offshore::before {
+    border-bottom-width: 7px;
+  }
+
+  .map-screen .faroe::after,
+  .map-screen .inland::after,
+  .map-screen .chile::after {
+    top: calc(100% + 0px);
+  }
+
+  .map-screen .norway::after,
+  .map-screen .ras::after,
+  .map-screen .offshore::after {
+    top: -28px;
+  }
+}

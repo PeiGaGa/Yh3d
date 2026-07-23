@@ -1,0 +1,110 @@
+@import url("./origin-map-details.css");
+
+/* 971 × 484 参考图逐像素校准；数值保持按视口等比缩放。 */
+@media (min-width: 761px) and (orientation: landscape) {
+  .map-screen .map-pin {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .map-screen .map-pin::before {
+    border-left-width: .62vw;
+    border-right-width: .62vw;
+  }
+
+  .map-screen .faroe {
+    --marker-gap: 1.985vw;
+    height: 2.78vw;
+    left: 58.24%;
+    top: 5.97%;
+    width: 6.82vw;
+  }
+
+  .map-screen .faroe::before {
+    border-top-width: .82vw;
+  }
+
+  .map-screen .faroe::after {
+    top: calc(100% + .575vw);
+  }
+
+  .map-screen .norway {
+    --marker-gap: 2.06vw;
+    height: 2.68vw;
+    left: 63.36%;
+    top: 6.97%;
+  }
+
+  .map-screen .norway::before {
+    border-bottom-width: .82vw;
+  }
+
+  .map-screen .norway::after {
+    top: -3.47vw;
+  }
+
+  .map-screen .inland {
+    --marker-gap: 1.77vw;
+    height: 2.99vw;
+    left: 40.64%;
+    top: 24.6%;
+  }
+
+  .map-screen .inland::before {
+    border-top-width: .82vw;
+  }
+
+  .map-screen .inland::after {
+    top: calc(100% + .36vw);
+  }
+
+  .map-screen .ras {
+    --marker-gap: 2.04vw;
+    height: 2.99vw;
+    left: 38.37%;
+    top: 32.07%;
+    width: 11.46vw;
+  }
+
+  .map-screen .ras::before {
+    border-bottom-width: .82vw;
+  }
+
+  .map-screen .ras::after {
+    top: -3.45vw;
+  }
+
+  .map-screen .offshore {
+    --marker-gap: 1.95vw;
+    height: 2.99vw;
+    left: 50.03%;
+    top: 46.17%;
+    width: 7.85vw;
+  }
+
+  .map-screen .offshore::before {
+    border-bottom-width: .82vw;
+  }
+
+  .map-screen .offshore::after {
+    top: -3.36vw;
+  }
+
+  .map-screen .chile {
+    --marker-gap: 2vw;
+    height: 3.09vw;
+    left: 90.13%;
+    top: 79.33%;
+    width: 4.66vw;
+  }
+
+  .map-screen .chile::before {
+    border-top-width: .82vw;
+  }
+
+  .map-screen .chile::after {
+    top: calc(100% + .59vw);
+  }
+}
