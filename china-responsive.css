@@ -1,0 +1,149 @@
+/*
+ * 中国方案终屏
+ * 以 ui/21.png（收起）和 ui/22.png（展开）的 2:1 大屏画布为基准。
+ */
+
+@media (min-width: 768px) and (orientation: landscape) {
+  .china-screen {
+    align-content: initial;
+    display: block;
+    overflow: hidden;
+    padding: 0;
+  }
+
+  .china-path,
+  .china-blueprint,
+  .blueprint-cards {
+    left: 4.65vw;
+    max-width: none;
+    position: absolute;
+    width: 90.7vw;
+  }
+
+  .china-path {
+    top: 15.5vh;
+  }
+
+  .china-path h2,
+  .china-blueprint h2 {
+    font-size: min(2.74vw, 5.48vh);
+    line-height: 1.3;
+    margin: 0;
+    white-space: nowrap;
+  }
+
+  .china-path h2 {
+    margin-bottom: 1.8vh;
+  }
+
+  .china-path h2 small,
+  .china-blueprint h2::after {
+    font-size: 0.78em;
+    margin-left: 0.42em;
+  }
+
+  .revolution-orbit {
+    aspect-ratio: 2164 / 562;
+    height: auto;
+    width: min(46.5vw, 93vh);
+  }
+
+  .revolution-orbit .path-steps b {
+    font-size: min(1.12vw, 2.24vh);
+    line-height: 1.28;
+  }
+
+  .revolution-orbit .path-steps span {
+    font-size: min(0.95vw, 1.9vh);
+    font-weight: 500;
+    line-height: 1.42;
+  }
+
+  .china-path > p {
+    font-size: min(1.3vw, 2.6vh);
+    line-height: 1.3;
+    margin: 1.3vh 0 0;
+  }
+
+  .china-blueprint {
+    align-items: initial;
+    display: block;
+    height: 26vh;
+    justify-items: initial;
+    text-align: left;
+    top: 56.8vh;
+  }
+
+  .china-blueprint h2 {
+    margin: 0;
+  }
+
+  .blueprint-trigger {
+    font-size: min(1.55vw, 3.1vh);
+    left: 50%;
+    line-height: 1.15;
+    padding: 0.48em 1.45em;
+    position: absolute;
+    top: 18.5vh;
+    transform: translateX(-50%);
+    transition: opacity 180ms ease, visibility 180ms ease;
+    white-space: nowrap;
+  }
+
+  .china-screen.is-blueprint-open .blueprint-trigger {
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+  }
+
+  .blueprint-cards {
+    gap: 2.35vw;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    top: 64.5vh;
+  }
+
+  .blueprint-cards article {
+    border-radius: min(0.9vw, 1.8vh);
+    height: 28.8vh;
+    min-height: 0;
+    padding: 3.8vh 2.05vw 2.5vh;
+  }
+
+  .blueprint-cards img {
+    height: 7.4vh;
+  }
+
+  .blueprint-cards h3 {
+    font-size: min(1.55vw, 3.1vh);
+    line-height: 1.3;
+    margin: 1.45vh 0 0.75vh;
+  }
+
+  .blueprint-cards p {
+    font-size: min(1.1vw, 2.2vh);
+    line-height: 1.55;
+  }
+
+  .china-screen .return-home {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) and (orientation: portrait) {
+  .china-path h2 small,
+  .china-blueprint h2::after {
+    display: block;
+    margin: 0.35em 0 0;
+  }
+
+  .china-blueprint {
+    justify-items: center;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blueprint-trigger {
+    transition: none;
+  }
+}

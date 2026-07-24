@@ -15,6 +15,8 @@ const auditStars = document.querySelector('[data-audit-stars]');
 const raceButton = document.querySelector('[data-action="freshness"]');
 const raceScreen = document.querySelector('[data-screen="freshness"]');
 const blueprintCards = document.querySelector('.blueprint-cards');
+const blueprintTrigger = document.querySelector('[data-action="blueprint"]');
+const chinaScreen = document.querySelector('[data-screen="china"]');
 const freshnessDesignSize = Object.freeze({ width: 1920, height: 1080 });
 const journeyDesignSize = Object.freeze({ width: 2048, height: 1024 });
 let raceFlightTimers = [];
@@ -351,6 +353,8 @@ function stepJourney(direction) {
 
 function resetBlueprint() {
   state.blueprintOpen = false;
+  chinaScreen.classList.remove('is-blueprint-open');
+  blueprintTrigger.setAttribute('aria-expanded', 'false');
   blueprintCards.classList.remove('is-visible');
   blueprintCards.hidden = true;
   publishPresentationState();
@@ -358,6 +362,8 @@ function resetBlueprint() {
 
 function toggleBlueprint() {
   state.blueprintOpen = !state.blueprintOpen;
+  chinaScreen.classList.toggle('is-blueprint-open', state.blueprintOpen);
+  blueprintTrigger.setAttribute('aria-expanded', String(state.blueprintOpen));
   if (state.blueprintOpen) {
     blueprintCards.hidden = false;
     requestAnimationFrame(() => blueprintCards.classList.add('is-visible'));
