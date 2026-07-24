@@ -241,6 +241,7 @@ function updateAudit() {
   const [stars, copy] = technology[state.auditDimension];
   document.querySelectorAll('[data-audit-technology]').forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.auditTechnology === state.auditTechnology)));
   document.querySelectorAll('[data-audit]').forEach((button) => button.setAttribute('aria-selected', String(button.dataset.audit === state.auditDimension)));
+  auditPanel.dataset.auditDimension = state.auditDimension;
   auditPanel.querySelector('h2').textContent = `${technology.name}—${auditLabels[state.auditDimension]}`;
   auditStars.setAttribute('aria-label', `${stars.length} 星`);
   auditStars.querySelectorAll('i').forEach((star, index) => star.classList.toggle('is-filled', index < stars.length));

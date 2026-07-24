@@ -31,12 +31,19 @@
   transform: none;
 }
 
-.audit-technologies img,
-.audit-technologies button[aria-pressed="true"] img {
+.audit-technologies img {
   display: block;
+  filter: brightness(0.96) saturate(0.98);
   height: auto;
   object-fit: contain;
+  opacity: 0.97;
+  transition: filter 180ms ease, opacity 180ms ease;
   width: 100%;
+}
+
+.audit-technologies button[aria-pressed="true"] img {
+  filter: brightness(1.08) saturate(1.06) drop-shadow(0 0 0.55rem rgba(70, 205, 255, 0.24));
+  opacity: 1;
 }
 
 .audit-dimensions {
@@ -121,11 +128,28 @@
 }
 
 .audit-detail h2 {
-  color: #ff22d5;
+  color: var(--audit-accent, #ff22d5);
   font-size: clamp(21px, 1.38vw, 49px);
   font-weight: 500;
   line-height: 1.28;
   margin: 0 0 0.18em;
+  transition: color 180ms ease;
+}
+
+.audit-detail[data-audit-dimension="disease"] {
+  --audit-accent: #ff22d5;
+}
+
+.audit-detail[data-audit-dimension="water"] {
+  --audit-accent: #12d9f2;
+}
+
+.audit-detail[data-audit-dimension="space"] {
+  --audit-accent: #12ef37;
+}
+
+.audit-detail[data-audit-dimension="escape"] {
+  --audit-accent: #fff200;
 }
 
 .audit-detail [data-audit-copy] {
@@ -221,6 +245,14 @@
 
 @media (prefers-reduced-motion: reduce) {
   .audit-technologies button {
+    transition: none;
+  }
+
+  .audit-technologies img {
+    transition: none;
+  }
+
+  .audit-detail h2 {
     transition: none;
   }
 }
