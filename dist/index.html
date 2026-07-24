@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#031d4d" />
     <title>连深海洋｜三文鱼养殖的革命之路</title>
-    <script type="module" crossorigin src="./assets/index-CNejhK4r.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DN8YF_uS.css">
+    <script type="module" crossorigin src="./assets/index-CeulRevj.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CnZV5y3R.css">
   </head>
   <body>
     <main id="app" data-stage aria-live="polite">
@@ -88,58 +88,73 @@
       </section>
 
       <section class="screen race-screen" data-screen="freshness" aria-labelledby="race-title" hidden>
-        <div class="race-heading"><h2 id="race-title">从源头到餐桌的鲜度竞速</h2><button class="race-button" type="button" data-action="freshness">开始竞速</button></div>
-        <div class="race-content">
-          <div class="race-map" aria-label="三文鱼货源地到中国市场的三种物流模式">
-            <div class="race-map-surface">
-              <img class="race-map-base" src="./assets/raceWorldMapBase-6S0zjVJT.png" alt="中国位于最右侧的暗蓝色点阵世界地图" />
-              <img class="race-map-china-lit" src="./assets/raceWorldMapChinaLit-lcJwSkIT.png" alt="" aria-hidden="true" />
-              <div class="race-mode-labels" aria-hidden="true">
-                <span class="mode-europe">欧洲中转模式</span>
-                <span class="mode-transocean">跨洋直飞模式</span>
-                <span class="mode-vessel">工船直达模式</span>
+        <div class="freshness-stage" data-freshness-stage>
+          <div class="race-heading"><h2 id="race-title">从源头到餐桌的鲜度竞速</h2><button class="race-button" type="button" data-action="freshness">开始竞速</button></div>
+          <div class="race-content">
+            <div class="race-map" aria-label="三文鱼从货源地经国内口岸抵达消费市场的三种物流模式">
+              <div class="race-map-surface">
+                <img class="race-map-base" src="./assets/raceWorldMapBase-6S0zjVJT.png" alt="中国位于最右侧的暗蓝色点阵世界地图" />
+                <img class="race-map-china-lit china-lit-europe" src="./assets/raceWorldMapChinaLit-lcJwSkIT.png" alt="" aria-hidden="true" />
+                <img class="race-map-china-lit china-lit-transocean" src="./assets/raceWorldMapChinaLit-lcJwSkIT.png" alt="" aria-hidden="true" />
+                <img class="race-map-china-lit china-lit-vessel" src="./assets/raceWorldMapChinaLit-lcJwSkIT.png" alt="" aria-hidden="true" />
+                <div class="race-mode-labels" aria-hidden="true">
+                  <span class="mode-europe"><strong>欧洲中转模式</strong><small>法罗群岛 / 挪威 → 欧洲枢纽空运 → 国内口岸</small></span>
+                  <span class="mode-transocean"><strong>跨洋直飞模式</strong><small>智利 / 澳大利亚 / 加拿大 → 国内口岸</small></span>
+                  <span class="mode-vessel"><strong>工船直达模式</strong><small>「苏海1号」→ 上岸口岸 → 国内市场</small></span>
+                </div>
+                <div class="route-logic" aria-hidden="true"><span>货源地</span><i>→</i><span>国内口岸</span><i>→</i><span>消费市场</span></div>
+                <svg class="race-route-layer" viewBox="0 0 1000 505" preserveAspectRatio="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="route-faroe-hub" gradientUnits="userSpaceOnUse" x1="511" y1="53" x2="535" y2="110"><stop stop-color="#ffffff"/><stop offset=".48" stop-color="#dce2e8"/><stop offset="1" stop-color="#7f8994"/></linearGradient>
+                    <linearGradient id="route-norway-hub" gradientUnits="userSpaceOnUse" x1="573" y1="52" x2="550" y2="94"><stop stop-color="#ffffff"/><stop offset=".48" stop-color="#dce2e8"/><stop offset="1" stop-color="#7f8994"/></linearGradient>
+                    <linearGradient id="route-brussels-china" gradientUnits="userSpaceOnUse" x1="535" y1="110" x2="850" y2="170"><stop stop-color="#ffffff"/><stop offset=".48" stop-color="#dce2e8"/><stop offset="1" stop-color="#7f8994"/></linearGradient>
+                    <linearGradient id="route-amsterdam-china" gradientUnits="userSpaceOnUse" x1="550" y1="94" x2="850" y2="170"><stop stop-color="#ffffff"/><stop offset=".48" stop-color="#dce2e8"/><stop offset="1" stop-color="#7f8994"/></linearGradient>
+                    <linearGradient id="route-canada-china" gradientUnits="userSpaceOnUse" x1="188" y1="94" x2="850" y2="170"><stop stop-color="#ffffff"/><stop offset=".48" stop-color="#dce2e8"/><stop offset="1" stop-color="#7f8994"/></linearGradient>
+                    <linearGradient id="route-chile-china" gradientUnits="userSpaceOnUse" x1="306" y1="341" x2="850" y2="170"><stop stop-color="#ffffff"/><stop offset=".48" stop-color="#dce2e8"/><stop offset="1" stop-color="#7f8994"/></linearGradient>
+                    <linearGradient id="route-australia-china" gradientUnits="userSpaceOnUse" x1="846" y1="326" x2="850" y2="170"><stop stop-color="#ffffff"/><stop offset=".48" stop-color="#dce2e8"/><stop offset="1" stop-color="#7f8994"/></linearGradient>
+                    <linearGradient id="route-vessel-shore" gradientUnits="userSpaceOnUse" x1="840" y1="145" x2="850" y2="170"><stop stop-color="#ffffff"/><stop offset=".6" stop-color="#edf0f3"/><stop offset="1" stop-color="#c4cbd2"/></linearGradient>
+                  </defs>
+                  <g class="race-routes-v2">
+                    <g class="route-pair route-europe" style="--route-delay:.45s; --route-duration:2.05s"><path class="route-draw" d="M511 53 Q523 82 535 110" stroke="url(#route-faroe-hub)"/><path class="route-final" d="M511 53 Q523 82 535 110" stroke="url(#route-faroe-hub)"/><circle class="route-flight-head" r="4"><animateMotion class="route-flight-motion" begin="indefinite" calcMode="paced" data-delay="450" dur="2.05s" fill="freeze" path="M511 53 Q523 82 535 110" restart="always"/></circle></g>
+                    <g class="route-pair route-europe" style="--route-delay:.7s; --route-duration:2.15s"><path class="route-draw" d="M573 52 Q560 72 550 94" stroke="url(#route-norway-hub)"/><path class="route-final" d="M573 52 Q560 72 550 94" stroke="url(#route-norway-hub)"/><circle class="route-flight-head" r="4"><animateMotion class="route-flight-motion" begin="indefinite" calcMode="paced" data-delay="700" dur="2.15s" fill="freeze" path="M573 52 Q560 72 550 94" restart="always"/></circle></g>
+                    <g class="transfer-node node-brussels" style="--node-delay:2.4s" transform="translate(535 110)"><rect x="-6" y="-6" width="12" height="12" transform="rotate(45)"/><text x="-12" y="26">布鲁塞尔</text></g>
+                    <g class="transfer-node node-amsterdam" style="--node-delay:2.7s" transform="translate(550 94)"><rect x="-6" y="-6" width="12" height="12" transform="rotate(45)"/><text x="12" y="-13">阿姆斯特丹</text></g>
+                    <g class="route-pair route-europe" style="--route-delay:2.9s; --route-duration:3.05s"><path class="route-draw" d="M535 110 Q690 100 850 170" stroke="url(#route-brussels-china)"/><path class="route-final" d="M535 110 Q690 100 850 170" stroke="url(#route-brussels-china)"/><circle class="route-flight-head" r="4"><animateMotion class="route-flight-motion" begin="indefinite" calcMode="paced" data-delay="2900" dur="3.05s" fill="freeze" path="M535 110 Q690 100 850 170" restart="always"/></circle></g>
+                    <g class="route-pair route-europe" style="--route-delay:3.2s; --route-duration:3.05s"><path class="route-draw" d="M550 94 Q700 102 850 170" stroke="url(#route-amsterdam-china)"/><path class="route-final" d="M550 94 Q700 102 850 170" stroke="url(#route-amsterdam-china)"/><circle class="route-flight-head" r="4"><animateMotion class="route-flight-motion" begin="indefinite" calcMode="paced" data-delay="3200" dur="3.05s" fill="freeze" path="M550 94 Q700 102 850 170" restart="always"/></circle></g>
+                    <g class="route-pair route-transocean" style="--route-delay:6.75s; --route-duration:4.2s"><path class="route-draw" d="M188 94 Q515 58 850 170" stroke="url(#route-canada-china)"/><path class="route-final" d="M188 94 Q515 58 850 170" stroke="url(#route-canada-china)"/><circle class="route-flight-head" r="4"><animateMotion class="route-flight-motion" begin="indefinite" calcMode="paced" data-delay="6750" dur="4.2s" fill="freeze" path="M188 94 Q515 58 850 170" restart="always"/></circle></g>
+                    <g class="route-pair route-transocean" style="--route-delay:7.05s; --route-duration:4.35s"><path class="route-draw" d="M306 341 Q585 310 850 170" stroke="url(#route-chile-china)"/><path class="route-final" d="M306 341 Q585 310 850 170" stroke="url(#route-chile-china)"/><circle class="route-flight-head" r="4"><animateMotion class="route-flight-motion" begin="indefinite" calcMode="paced" data-delay="7050" dur="4.35s" fill="freeze" path="M306 341 Q585 310 850 170" restart="always"/></circle></g>
+                    <g class="route-pair route-transocean" style="--route-delay:7.35s; --route-duration:3.7s"><path class="route-draw" d="M846 326 Q872 245 850 170" stroke="url(#route-australia-china)"/><path class="route-final" d="M846 326 Q872 245 850 170" stroke="url(#route-australia-china)"/><circle class="route-flight-head" r="4"><animateMotion class="route-flight-motion" begin="indefinite" calcMode="paced" data-delay="7350" dur="3.7s" fill="freeze" path="M846 326 Q872 245 850 170" restart="always"/></circle></g>
+                    <g class="route-pair route-vessel" style="--route-delay:12.05s; --route-duration:1.8s"><path class="route-draw" d="M840 145 Q847 154 850 170" stroke="url(#route-vessel-shore)"/><path class="route-final" d="M840 145 Q847 154 850 170" stroke="url(#route-vessel-shore)"/><circle class="route-flight-head" r="4"><animateMotion class="route-flight-motion" begin="indefinite" calcMode="paced" data-delay="12050" dur="1.8s" fill="freeze" path="M840 145 Q847 154 850 170" restart="always"/></circle></g>
+                  </g>
+                  <g class="source-markers-v2">
+                    <g class="source-blue" transform="translate(511 53)"><circle r="8"/><text x="-15" y="-14">法罗群岛</text></g>
+                    <g class="source-blue" transform="translate(573 52)"><circle r="8"/><text x="15" y="-12">挪威</text></g>
+                    <g class="source-green" transform="translate(188 94)"><circle r="8"/><text x="0" y="-14">加拿大</text></g>
+                    <g class="source-green" transform="translate(306 341)"><circle r="8"/><text x="0" y="27">智利</text></g>
+                    <g class="source-green" transform="translate(846 326)"><circle r="8"/><text x="0" y="27">澳大利亚</text></g>
+                    <g class="source-orange" transform="translate(840 145)"><circle r="9"/><text x="-14" y="-15">「苏海1号」</text></g>
+                  </g>
+                  <g class="china-port" transform="translate(850 170)">
+                    <circle class="port-pulse pulse-europe" r="15"/>
+                    <circle class="port-pulse pulse-transocean" r="15"/>
+                    <circle class="port-pulse pulse-vessel" r="15"/>
+                    <circle class="port-core" r="7"/>
+                    <text x="15" y="27">国内口岸</text>
+                  </g>
+                  <g class="china-market" transform="translate(790 208)"><text>消费市场</text></g>
+                </svg>
               </div>
-              <svg class="race-route-layer" viewBox="0 0 1000 505" preserveAspectRatio="none" aria-hidden="true">
-                <defs>
-                  <linearGradient id="route-europe-origin" gradientUnits="userSpaceOnUse" x1="545" y1="88" x2="565" y2="145"><stop stop-color="#2aa9ff"/><stop offset="1" stop-color="#228ed1"/></linearGradient>
-                  <linearGradient id="route-europe-china" gradientUnits="userSpaceOnUse" x1="555" y1="142" x2="800" y2="155"><stop stop-color="#228ed1"/><stop offset="1" stop-color="#8b9aaa"/></linearGradient>
-                  <linearGradient id="route-green-west" gradientUnits="userSpaceOnUse" x1="170" y1="240" x2="800" y2="155"><stop stop-color="#20ec8b"/><stop offset="1" stop-color="#879a9c"/></linearGradient>
-                  <linearGradient id="route-green-east" gradientUnits="userSpaceOnUse" x1="880" y1="390" x2="800" y2="155"><stop stop-color="#20ec8b"/><stop offset="1" stop-color="#879a9c"/></linearGradient>
-                  <linearGradient id="route-orange" gradientUnits="userSpaceOnUse" x1="835" y1="165" x2="850" y2="170"><stop stop-color="#ff9c2b"/><stop offset="1" stop-color="#a4a9aa"/></linearGradient>
-                </defs>
-                <g class="race-routes-v2">
-                  <g class="route-pair route-europe" style="--route-delay:.25s"><path class="route-draw" d="M545 88 Q544 119 548 145" stroke="url(#route-europe-origin)"/><path class="route-final" d="M545 88 Q544 119 548 145" stroke="url(#route-europe-origin)"/></g>
-                  <g class="route-pair route-europe" style="--route-delay:.55s"><path class="route-draw" d="M585 105 Q574 124 565 140" stroke="url(#route-europe-origin)"/><path class="route-final" d="M585 105 Q574 124 565 140" stroke="url(#route-europe-origin)"/></g>
-                  <g class="transfer-node node-brussels" style="--node-delay:1.7s" transform="translate(548 145)"><rect x="-6" y="-6" width="12" height="12" transform="rotate(45)"/><text x="-10" y="25">布鲁塞尔</text></g>
-                  <g class="transfer-node node-amsterdam" style="--node-delay:1.95s" transform="translate(565 140)"><rect x="-6" y="-6" width="12" height="12" transform="rotate(45)"/><text x="10" y="-13">阿姆斯特丹</text></g>
-                  <g class="route-pair route-europe" style="--route-delay:2.35s"><path class="route-draw" d="M548 145 Q675 88 800 155" stroke="url(#route-europe-china)"/><path class="route-final" d="M548 145 Q675 88 800 155" stroke="url(#route-europe-china)"/></g>
-                  <g class="route-pair route-europe" style="--route-delay:2.65s"><path class="route-draw" d="M565 140 Q690 101 800 155" stroke="url(#route-europe-china)"/><path class="route-final" d="M565 140 Q690 101 800 155" stroke="url(#route-europe-china)"/></g>
-                  <g class="route-pair route-transocean" style="--route-delay:4.8s"><path class="route-draw" d="M170 115 Q485 12 800 155" stroke="url(#route-green-west)"/><path class="route-final" d="M170 115 Q485 12 800 155" stroke="url(#route-green-west)"/></g>
-                  <g class="route-pair route-transocean" style="--route-delay:5.15s"><path class="route-draw" d="M295 390 Q570 446 800 155" stroke="url(#route-green-west)"/><path class="route-final" d="M295 390 Q570 446 800 155" stroke="url(#route-green-west)"/></g>
-                  <g class="route-pair route-transocean" style="--route-delay:5.5s"><path class="route-draw" d="M880 390 Q872 250 800 155" stroke="url(#route-green-east)"/><path class="route-final" d="M880 390 Q872 250 800 155" stroke="url(#route-green-east)"/></g>
-                  <g class="route-pair route-vessel" style="--route-delay:8s"><path class="route-draw" d="M835 165 Q843 160 850 170" stroke="url(#route-orange)"/><path class="route-final" d="M835 165 Q843 160 850 170" stroke="url(#route-orange)"/></g>
-                </g>
-                <g class="source-markers-v2">
-                  <g class="source-blue" transform="translate(545 88)"><circle r="8"/><text x="-15" y="-14">法罗群岛</text></g>
-                  <g class="source-blue" transform="translate(585 105)"><circle r="8"/><text x="15" y="-12">挪威</text></g>
-                  <g class="source-green" transform="translate(170 115)"><circle r="8"/><text x="0" y="-14">加拿大</text></g>
-                  <g class="source-green" transform="translate(295 390)"><circle r="8"/><text x="0" y="27">智利</text></g>
-                  <g class="source-green" transform="translate(880 390)"><circle r="8"/><text x="0" y="27">澳大利亚</text></g>
-                  <g class="source-orange" transform="translate(835 165)"><circle r="9"/><text x="27" y="-12">「苏海1号」</text></g>
-                </g>
-                <g class="china-arrival" transform="translate(800 155)"><circle class="arrival-pulse" r="15"/><circle class="arrival-core" r="7"/><text x="0" y="31">中国市场</text></g>
-              </svg>
+            </div>
+            <div class="freshness-levels" aria-label="三文鱼鲜度层级">
+              <h3>三文鱼鲜度层级</h3>
+              <article style="--tier-size:100%; --tier-delay:.35s"><div><b>5—7+天</b><span>进口海运 · 常规冷链</span></div><i></i></article>
+              <article style="--tier-size:78%; --tier-delay:.95s"><div><b>3—5天</b><span>进口空运 · 常规通道</span></div><i></i></article>
+              <article style="--tier-size:56%; --tier-delay:1.55s"><div><b>48—72小时</b><span>进口空运 · 极速通道</span></div><i></i></article>
+              <article class="freshest" style="--tier-size:32%; --tier-delay:2.15s"><div><b>24小时</b><span>“苏海1号” · 深远海直接上岸</span></div><i></i></article>
             </div>
           </div>
-          <div class="freshness-levels" aria-label="三文鱼鲜度层级">
-            <h3>三文鱼鲜度层级</h3>
-            <article style="--tier-size:100%; --tier-delay:.35s"><div><b>5—7+天</b><span>进口海运 · 常规冷链</span></div><i></i></article>
-            <article style="--tier-size:78%; --tier-delay:.95s"><div><b>3—5天</b><span>进口空运 · 常规通道</span></div><i></i></article>
-            <article style="--tier-size:56%; --tier-delay:1.55s"><div><b>48—72小时</b><span>进口空运 · 极速通道</span></div><i></i></article>
-            <article class="freshest" style="--tier-size:32%; --tier-delay:2.15s"><div><b>24小时</b><span>“苏海1号” · 深远海直接上岸</span></div><i></i></article>
-          </div>
+          <button class="page-next" type="button" data-action="next" aria-label="进入生命旅程页"><span>›</span></button>
         </div>
-        <button class="page-next" type="button" data-action="next" aria-label="进入生命旅程页"><span>›</span></button>
       </section>
 
       <section class="screen journey-screen" data-screen="journey" aria-labelledby="journey-title" hidden>

@@ -1,0 +1,556 @@
+/*
+ * 鲜度竞速页使用 1920 × 1080 设计画布。
+ * 画布只做统一缩放，不在窄屏改列、不改变地图比例，保证任意尺寸下视觉关系一致。
+ */
+#app {
+  --freshness-scale: 1;
+}
+
+#app[data-current-screen="freshness"] {
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+}
+
+.race-screen {
+  animation: none;
+  display: block;
+  height: 100vh;
+  height: 100svh;
+  min-height: 0;
+  overflow: hidden;
+  padding: 0;
+  position: relative;
+  width: 100%;
+}
+
+.freshness-stage {
+  height: 1080px;
+  left: 50%;
+  overflow: hidden;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%) scale(var(--freshness-scale));
+  transform-origin: center;
+  width: 1920px;
+}
+
+#app[data-current-screen="freshness"] > .masthead {
+  align-items: flex-start;
+  height: 1080px;
+  left: 50%;
+  padding: 50px 86px 0;
+  pointer-events: none;
+  position: absolute;
+  right: auto;
+  top: 50%;
+  transform: translate(-50%, -50%) scale(var(--freshness-scale));
+  transform-origin: center;
+  width: 1920px;
+}
+
+#app[data-current-screen="freshness"] > .masthead > * {
+  pointer-events: auto;
+}
+
+#app[data-current-screen="freshness"] > .masthead .brand {
+  width: 246px;
+}
+
+#app[data-current-screen="freshness"] > .masthead .main-nav {
+  flex-wrap: nowrap;
+  gap: 18px;
+  justify-content: flex-end;
+}
+
+#app[data-current-screen="freshness"] > .masthead .main-nav button {
+  font-size: 23px;
+  padding: .35em 1.1em;
+}
+
+.freshness-stage .race-heading {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  gap: 0;
+  height: 62px;
+  justify-content: space-between;
+  left: 77px;
+  position: absolute;
+  right: 77px;
+  top: 214px;
+  width: auto;
+}
+
+.freshness-stage .race-heading h2 {
+  font-size: 48px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.freshness-stage .race-button {
+  font-size: 20px;
+  padding: .48em 1.45em;
+}
+
+.freshness-stage .race-content {
+  align-items: center;
+  display: grid;
+  gap: 46px;
+  grid-template-columns: 1173px 547px;
+  height: 592px;
+  left: 77px;
+  max-height: none;
+  position: absolute;
+  top: 298px;
+  width: 1766px;
+}
+
+.freshness-stage .race-map {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  max-width: none;
+  min-width: 0;
+  width: 1173px;
+}
+
+.freshness-stage .race-map-surface {
+  aspect-ratio: auto;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  height: 592px;
+  overflow: hidden;
+  position: relative;
+  width: 1173px;
+}
+
+.freshness-stage .race-map-surface > img {
+  height: 100%;
+  inset: 0;
+  object-fit: cover;
+  position: absolute;
+  width: 100%;
+}
+
+.freshness-stage .race-map-china-lit {
+  opacity: 0;
+}
+
+.freshness-stage .race-map-china-lit.china-lit-vessel {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  outline: 0;
+}
+
+.freshness-stage .race-route-layer {
+  height: 100%;
+  inset: 0;
+  overflow: visible;
+  pointer-events: none;
+  position: absolute;
+  width: 100%;
+  z-index: 3;
+}
+
+.freshness-stage .race-mode-labels {
+  left: 24px;
+  min-height: 74px;
+  min-width: 440px;
+  position: absolute;
+  top: 22px;
+  z-index: 5;
+}
+
+.freshness-stage .race-mode-labels span {
+  backdrop-filter: blur(10px);
+  background: linear-gradient(90deg, rgba(0, 20, 76, .9), rgba(0, 20, 76, .55));
+  border: 1px solid currentColor;
+  border-left-width: 5px;
+  border-radius: 12px;
+  box-shadow: 0 7px 26px rgba(0, 5, 51, .42);
+  display: grid;
+  font-size: 21px;
+  gap: 3px;
+  left: 0;
+  min-width: 430px;
+  opacity: 0;
+  padding: 11px 17px 12px;
+  position: absolute;
+  top: 0;
+  white-space: nowrap;
+}
+
+.freshness-stage .race-mode-labels strong {
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.freshness-stage .race-mode-labels small {
+  color: #effaff;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: .02em;
+}
+
+.freshness-stage .race-mode-labels .mode-europe {
+  color: #45baff;
+}
+
+.freshness-stage .race-mode-labels .mode-transocean {
+  color: #28ee98;
+}
+
+.freshness-stage .race-mode-labels .mode-vessel {
+  color: #ff9f32;
+}
+
+.freshness-stage .route-logic {
+  align-items: center;
+  backdrop-filter: blur(8px);
+  background: rgba(0, 24, 81, .72);
+  border: 1px solid rgba(135, 214, 255, .38);
+  border-radius: 999px;
+  bottom: 20px;
+  color: #dff7ff;
+  display: flex;
+  font-size: 14px;
+  gap: 9px;
+  left: 24px;
+  padding: 7px 14px;
+  position: absolute;
+  z-index: 5;
+}
+
+.freshness-stage .route-logic i {
+  color: #74d9ff;
+  font-style: normal;
+}
+
+.freshness-stage .route-pair path {
+  fill: none;
+  stroke-linecap: round;
+  stroke-width: 2.7;
+  vector-effect: non-scaling-stroke;
+}
+
+.freshness-stage .route-draw {
+  opacity: 0;
+  stroke-dasharray: 1400;
+  stroke-dashoffset: 1400;
+}
+
+.freshness-stage .route-final {
+  opacity: 0;
+  stroke-dasharray: 7 10;
+}
+
+.freshness-stage .route-flight-head {
+  fill: #fff;
+  filter: drop-shadow(0 0 5px #fff) drop-shadow(0 0 10px rgba(255, 255, 255, .85));
+  opacity: 0;
+  pointer-events: none;
+  will-change: opacity;
+}
+
+.freshness-stage .transfer-node {
+  fill: #3fb5fa;
+  opacity: 0;
+}
+
+.freshness-stage .transfer-node text,
+.freshness-stage .source-markers-v2 text,
+.freshness-stage .china-port text,
+.freshness-stage .china-market text {
+  fill: #f2fbff;
+  font-size: 15px;
+  font-weight: 650;
+  paint-order: stroke;
+  stroke: #042e6b;
+  stroke-linejoin: round;
+  stroke-width: 4px;
+}
+
+.freshness-stage .source-markers-v2 circle {
+  stroke: #fff;
+  stroke-width: 2.5;
+}
+
+.freshness-stage .source-markers-v2 .source-blue circle {
+  fill: #25a9ff;
+  filter: drop-shadow(0 0 8px #25a9ff);
+}
+
+.freshness-stage .source-markers-v2 .source-green circle {
+  fill: #1eeb84;
+  filter: drop-shadow(0 0 8px #1eeb84);
+}
+
+.freshness-stage .source-markers-v2 .source-orange circle {
+  fill: #ff941f;
+  filter: drop-shadow(0 0 9px #ff941f);
+}
+
+.freshness-stage .source-markers-v2 text {
+  text-anchor: middle;
+}
+
+.freshness-stage .source-markers-v2 .source-orange text {
+  text-anchor: end;
+}
+
+.freshness-stage .china-port .port-core {
+  fill: #dffcff;
+  opacity: .45;
+  stroke: #61ebf8;
+  stroke-width: 2;
+}
+
+.freshness-stage .china-port .port-pulse {
+  fill: none;
+  opacity: 0;
+  stroke: #7cffff;
+  stroke-width: 3;
+}
+
+.freshness-stage .china-port text {
+  opacity: .48;
+  text-anchor: start;
+}
+
+.freshness-stage .china-market text {
+  opacity: .42;
+  text-anchor: middle;
+}
+
+.race-active .freshness-stage .route-draw {
+  animation: freshness-route-grow var(--route-duration, 3s) linear var(--route-delay) forwards,
+    freshness-route-solid-out .15s linear calc(var(--route-delay) + var(--route-duration) - .02s) forwards;
+}
+
+.race-active .freshness-stage .route-final {
+  animation: freshness-route-final-in .15s linear calc(var(--route-delay) + var(--route-duration) - .04s) forwards;
+}
+
+.race-active .freshness-stage .route-flight-head {
+  animation: freshness-flight-head var(--route-duration, 3s) linear var(--route-delay) forwards;
+}
+
+.race-active .freshness-stage .transfer-node {
+  animation: freshness-node-in .38s ease-out var(--node-delay) forwards;
+}
+
+.race-active .freshness-stage .mode-europe {
+  animation: freshness-mode-caption 6.4s ease both .18s;
+}
+
+.race-active .freshness-stage .mode-transocean {
+  animation: freshness-mode-caption 5.2s ease both 6.55s;
+}
+
+.race-active .freshness-stage .mode-vessel {
+  animation: freshness-mode-caption-final .45s ease 11.8s forwards;
+}
+
+.race-active .freshness-stage .china-lit-europe {
+  animation: freshness-china-flash 1.15s ease 6.15s both;
+}
+
+.race-active .freshness-stage .china-lit-transocean {
+  animation: freshness-china-flash 1.15s ease 11.3s both;
+}
+
+.race-active .freshness-stage .china-lit-vessel {
+  animation: freshness-china-stay .9s ease 13.72s forwards;
+}
+
+.race-active .freshness-stage .china-port .port-core,
+.race-active .freshness-stage .china-port text,
+.race-active .freshness-stage .china-market text {
+  animation: freshness-arrival-in .45s ease 6.15s forwards;
+}
+
+.race-active .freshness-stage .pulse-europe {
+  animation: freshness-arrival-pulse 1.1s ease-out 6.15s;
+}
+
+.race-active .freshness-stage .pulse-transocean {
+  animation: freshness-arrival-pulse 1.1s ease-out 11.3s;
+}
+
+.race-active .freshness-stage .pulse-vessel {
+  animation: freshness-arrival-pulse 1.35s ease-out 13.72s 2;
+}
+
+.freshness-stage .freshness-levels {
+  backdrop-filter: blur(18px) saturate(125%);
+  background: linear-gradient(150deg, rgba(12, 83, 178, .8), rgba(3, 31, 98, .64));
+  border: 1px solid rgba(139, 225, 255, .34);
+  border-radius: 24px;
+  box-shadow: 0 22px 58px rgba(0, 10, 72, .35);
+  display: grid;
+  gap: 20px;
+  min-height: 361px;
+  min-width: 0;
+  padding: 32px;
+  width: 547px;
+}
+
+.freshness-stage .freshness-levels h3 {
+  color: #effcff;
+  font-size: 30px;
+  font-weight: 500;
+  margin: 0 0 .15em;
+  text-align: center;
+}
+
+.freshness-stage .freshness-levels article {
+  opacity: .38;
+}
+
+.freshness-stage .freshness-levels article div {
+  align-items: baseline;
+  display: flex;
+  flex-direction: row;
+  gap: .7em;
+  justify-content: space-between;
+  margin-bottom: .48em;
+}
+
+.freshness-stage .freshness-levels b {
+  color: #f7fdff;
+  font-size: 23px;
+  white-space: nowrap;
+}
+
+.freshness-stage .freshness-levels span {
+  color: #b9e7ff;
+  font-size: 16px;
+  text-align: right;
+}
+
+.freshness-stage .freshness-levels i {
+  background: linear-gradient(90deg, #1768df, #5dccff);
+  border-radius: 99px;
+  box-shadow: 0 0 14px rgba(55, 178, 255, .45);
+  display: block;
+  height: 15px;
+  transform: scaleX(0);
+  transform-origin: left;
+  width: var(--tier-size);
+}
+
+.freshness-stage .freshness-levels article:nth-of-type(2) i {
+  background: linear-gradient(90deg, #1b78df, #43d6e9);
+}
+
+.freshness-stage .freshness-levels article:nth-of-type(3) i {
+  background: linear-gradient(90deg, #1ca0d9, #42efc3);
+}
+
+.freshness-stage .freshness-levels article.freshest b {
+  color: #8dfff5;
+}
+
+.freshness-stage .freshness-levels article.freshest i {
+  background: linear-gradient(90deg, #ff8d2c, #74fff2);
+  box-shadow: 0 0 18px rgba(87, 255, 236, .68);
+}
+
+.race-active .freshness-stage .freshness-levels article {
+  animation: freshness-tier-reveal .48s ease var(--tier-delay) forwards;
+}
+
+.race-active .freshness-stage .freshness-levels i {
+  animation: freshness-tier-grow .82s cubic-bezier(.2, .82, .2, 1) var(--tier-delay) forwards;
+}
+
+.freshness-stage > .page-next {
+  bottom: 65px;
+  font-size: 64px;
+  height: 96px;
+  left: 50%;
+  width: 96px;
+}
+
+@keyframes freshness-route-grow {
+  0% { opacity: 0; stroke-dashoffset: 1400; }
+  8% { opacity: 1; }
+  100% { opacity: 1; stroke-dashoffset: 0; }
+}
+
+@keyframes freshness-route-solid-out {
+  to { opacity: 0; }
+}
+
+@keyframes freshness-route-final-in {
+  to { opacity: .96; }
+}
+
+@keyframes freshness-flight-head {
+  0% { opacity: 0; }
+  5%, 92% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+@keyframes freshness-node-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes freshness-mode-caption {
+  0%, 100% { opacity: 0; transform: translateY(-7px); }
+  8%, 83% { opacity: 1; transform: none; }
+}
+
+@keyframes freshness-mode-caption-final {
+  from { opacity: 0; transform: translateY(-7px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes freshness-china-flash {
+  0%, 100% { opacity: 0; }
+  28%, 74% { opacity: 1; }
+}
+
+@keyframes freshness-china-stay {
+  to { opacity: 1; }
+}
+
+@keyframes freshness-arrival-in {
+  to { opacity: 1; }
+}
+
+@keyframes freshness-arrival-pulse {
+  0% { opacity: .9; r: 15; }
+  100% { opacity: 0; r: 42; }
+}
+
+@keyframes freshness-tier-reveal {
+  to { opacity: 1; }
+}
+
+@keyframes freshness-tier-grow {
+  to { transform: scaleX(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .race-active .freshness-stage .route-draw,
+  .race-active .freshness-stage .route-final,
+  .race-active .freshness-stage .route-flight-head,
+  .race-active .freshness-stage .transfer-node,
+  .race-active .freshness-stage .race-mode-labels span,
+  .race-active .freshness-stage .race-map-china-lit,
+  .race-active .freshness-stage .china-port .port-core,
+  .race-active .freshness-stage .china-port .port-pulse,
+  .race-active .freshness-stage .china-port text,
+  .race-active .freshness-stage .china-market text,
+  .race-active .freshness-stage .freshness-levels article,
+  .race-active .freshness-stage .freshness-levels i {
+    animation-delay: 0ms !important;
+    animation-duration: .01ms !important;
+  }
+}

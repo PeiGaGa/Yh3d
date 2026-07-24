@@ -15,6 +15,8 @@ const auditStars = document.querySelector('[data-audit-stars]');
 const raceButton = document.querySelector('[data-action="freshness"]');
 const raceScreen = document.querySelector('[data-screen="freshness"]');
 const blueprintCards = document.querySelector('.blueprint-cards');
+const freshnessDesignSize = Object.freeze({ width: 1920, height: 1080 });
+let raceFlightTimers = [];
 
 const order = ['home', 'origin-intro', 'origin-map', 'system-intro', 'system', 'audit-intro', 'audit', 'future-intro', 'freshness', 'journey', 'china'];
 const mapDialogOrder = ['faroe', 'norway', 'inland', 'ras', 'offshore', 'chile'];
@@ -79,6 +81,14 @@ const auditData = {
 };
 
 const auditLabels = { disease: '病害与寄生虫防控', water: '水体污染与生态影响', space: '养殖空间与土地/海岸线占用', escape: '野生种群遗传污染（逃逸风险）' };
+
+function updateFreshnessScale() {
+  const viewport = window.visualViewport;
+  const width = viewport?.width || window.innerWidth;
+  const height = viewport?.height || window.innerHeight;
+  const scale = Math.min(width / freshnessDesignSize.width, height / freshnessDesignSize.height);
+  app.style.setProperty('--freshness-scale', String(Math.max(scale, 0.01)));
+}
 
 function preloadDialogImages() {
   Object.values(dialogs).forEach(({ image: source }) => {
@@ -262,6 +272,30 @@ function selectAudit(key) {
   publishPresentationState();
 }
 
+function stopRaceFlightMotions() {
+  raceFlightTimers.forEach((timer) => window.clearTimeout(timer));
+  raceFlightTimers = [];
+  raceScreen.querySelectorAll('.route-flight-motion').forEach((motion) => {
+    try {
+      motion.endElement();
+    } catch {
+      // The motion may not have started yet.
+    }
+  });
+}
+
+function startRaceFlightMotions() {
+  stopRaceFlightMotions();
+  raceScreen.querySelectorAll('.route-flight-motion').forEach((motion) => {
+    const delay = Math.max(0, Number(motion.dataset.delay) || 0);
+    const timer = window.setTimeout(() => {
+      if (!raceScreen.classList.contains('race-active')) return;
+      motion.beginElement();
+    }, delay);
+    raceFlightTimers.push(timer);
+  });
+}
+
 function restartRace() {
   state.freshness = {
     active: true,
@@ -271,12 +305,14 @@ function restartRace() {
   raceScreen.classList.remove('race-active');
   void raceScreen.offsetWidth;
   raceScreen.classList.add('race-active');
+  startRaceFlightMotions();
   raceButton.textContent = '再次竞速';
   publishPresentationState();
 }
 
 function resetFreshness() {
   state.freshness = { ...state.freshness, active: false, startedAt: 0 };
+  stopRaceFlightMotions();
   raceScreen.classList.remove('race-active');
   raceButton.textContent = '开始竞速';
   publishPresentationState();
@@ -347,6 +383,7 @@ function applyFreshness(next) {
     startedAt: Number.isFinite(freshness.startedAt) ? freshness.startedAt : 0,
   };
   if (!state.freshness.active) {
+    stopRaceFlightMotions();
     raceScreen.classList.remove('race-active');
     raceButton.textContent = '开始竞速';
     return;
@@ -355,6 +392,7 @@ function applyFreshness(next) {
     raceScreen.classList.remove('race-active');
     void raceScreen.offsetWidth;
     raceScreen.classList.add('race-active');
+    startRaceFlightMotions();
   }
   raceButton.textContent = '再次竞速';
 }
@@ -441,6 +479,9 @@ document.addEventListener('keydown', (event) => {
   if (event.key === 'ArrowLeft') { event.preventDefault(); nextPage(-1); }
 });
 window.addEventListener('hashchange', () => showSection(location.hash.slice(1) || 'home'));
+window.addEventListener('resize', updateFreshnessScale, { passive: true });
+window.visualViewport?.addEventListener('resize', updateFreshnessScale, { passive: true });
+updateFreshnessScale();
 showSection(location.hash.slice(1) || 'home');
 updateAudit();
 selectJourney('egg');
