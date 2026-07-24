@@ -31,6 +31,14 @@
   filter: brightness(.65) saturate(.87);
 }
 
+#app[data-current-screen="home"] .water-motion,
+#app[data-current-screen="origin-intro"] .water-motion,
+#app[data-current-screen="system-intro"] .water-motion,
+#app[data-current-screen="audit-intro"] .water-motion,
+#app[data-current-screen="future-intro"] .water-motion {
+  filter: brightness(1) saturate(1);
+}
+
 @media (max-width: 760px), (orientation: portrait) {
   .masthead {
     left: 22px;
