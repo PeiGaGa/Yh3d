@@ -1,22 +1,30 @@
 ﻿/* System detail dialog reference treatment (ui/12.png). */
 .detail-dialog.system-dialog[open] {
+  /*
+   * Keep the complete card on the same scale as the 1053 × 520 UI reference:
+   * 596 × 294 card, constrained by whichever viewport edge is tighter.
+   */
   animation: none;
-  height: min(43.5vh, 770px);
-  max-height: min(43.5vh, 770px);
+  aspect-ratio: 298 / 147;
+  container-type: inline-size;
+  height: auto;
+  max-height: none;
+  max-width: none;
   transform: none;
-  width: min(56.7vw, 2004px);
+  width: min(56.7vw, 114.65vh);
 }
 
 .detail-dialog.system-dialog .dialog-copy {
   display: grid;
   grid-template-rows: auto auto 1fr;
   min-height: 0;
+  min-width: 0;
   overflow: hidden;
-  padding: clamp(30px, 4.6vw, 164px) clamp(28px, 3.55vw, 128px);
+  padding: 8.11cqw 6.26cqw;
 }
 
 .detail-dialog.system-dialog .dialog-copy h2 {
-  font-size: clamp(24px, 2vw, 66px);
+  font-size: 3.53cqw;
   line-height: 1.25;
   margin: 0;
 }
@@ -24,35 +32,40 @@
 .detail-dialog.system-dialog .dialog-dots {
   align-items: center;
   display: flex;
-  gap: clamp(10px, 1vw, 18px);
+  gap: 1.76cqw;
   justify-self: start;
   left: auto;
-  margin: clamp(28px, 2.3vw, 82px) 0 clamp(18px, 1.4vw, 32px);
+  margin: 4.06cqw 0 2.47cqw;
   position: static;
   top: auto;
   z-index: auto;
 }
 
 .detail-dialog.system-dialog .dialog-dots i {
-  height: clamp(14px, 1vw, 29px);
-  width: clamp(14px, 1vw, 29px);
+  height: 1.76cqw;
+  width: 1.76cqw;
 }
 
 .detail-dialog.system-dialog .dialog-copy > p:last-child {
   align-self: start;
-  font-size: clamp(15px, 1.16vw, 22px);
+  font-size: 2.05cqw;
   line-height: 1.9;
   margin: 0;
 }
 
 .detail-dialog.system-dialog .dialog-close {
-  height: clamp(20px, 1.75vw, 64px);
-  right: clamp(10px, 1.2vw, 42px);
-  top: clamp(10px, 1.2vw, 42px);
-  width: clamp(20px, 1.75vw, 64px);
+  height: 3.09cqw;
+  right: 2.12cqw;
+  top: 2.12cqw;
+  width: 3.09cqw;
 }
 
-@media (max-width: 760px), (orientation: portrait) {
+.detail-dialog.system-dialog .dialog-photo {
+  min-height: 0;
+  min-width: 0;
+}
+
+@media (orientation: portrait) {
   .detail-dialog.system-dialog[open] {
     align-content: start;
     grid-template-columns: 1fr;

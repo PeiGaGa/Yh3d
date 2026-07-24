@@ -1,68 +1,67 @@
-/* Reference dialog scales with the viewport while retaining usable mobile floors. */
+/*
+ * Origin detail dialogs use one scale derived from the approved 1920 × 960
+ * canvas. The card and every internal measurement therefore retain the same
+ * proportions at every viewport size and aspect ratio.
+ */
 .detail-dialog:not(.system-dialog)[open] {
   animation: none;
-  border-radius: clamp(12px, 1.17vw, 24px);
+  aspect-ratio: 971 / 484;
+  border-radius: min(1.17vw, 2.34vh);
+  container-type: inline-size;
+  grid-template-columns: 52% 48%;
+  height: auto;
+  max-height: none;
+  max-width: none;
+  min-height: 0;
+  overflow: hidden;
   transform: none;
+  width: min(54vw, 108vh);
 }
 
 .detail-dialog:not(.system-dialog)::backdrop {
-  backdrop-filter: blur(clamp(3px, .3vw, 6px));
+  backdrop-filter: blur(min(.3vw, .6vh));
 }
 
 .detail-dialog:not(.system-dialog) .dialog-copy {
-  padding: clamp(37px, 3.7vw, 78px) clamp(27px, 2.8vw, 58px) clamp(26px, 2.55vw, 52px);
+  min-height: 0;
+  min-width: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 6cqw 4.8cqw 4.5cqw;
+  scrollbar-color: rgba(194, 235, 255, .68) transparent;
+  scrollbar-width: thin;
 }
 
 .detail-dialog:not(.system-dialog) .dialog-copy h2 {
-  font-size: clamp(20px, 2.1vw, 43px);
-  margin-bottom: clamp(24px, 2.34vw, 48px);
+  font-size: 3.6cqw;
+  line-height: 1.25;
+  margin: 0 0 3cqw;
 }
 
 .detail-dialog:not(.system-dialog) .dialog-quote {
-  font-size: clamp(14px, 1.35vw, 28px);
-  margin-bottom: clamp(30px, 3.05vw, 62px);
+  font-size: 2cqw;
+  line-height: 1.3;
+  margin: 0 0 3.2cqw;
+  max-width: 100%;
+  padding: .32em 1em;
 }
 
 .detail-dialog:not(.system-dialog) .dialog-copy > p:last-child {
-  font-size: clamp(12.5px, 1.29vw, 28px);
-  line-height: 1.78;
+  font-size: 2.1cqw;
+  line-height: 1.65;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.detail-dialog:not(.system-dialog) .dialog-photo {
+  min-height: 0;
+  min-width: 0;
 }
 
 .detail-dialog:not(.system-dialog) .dialog-close {
-  height: clamp(20px, 1.95vw, 40px);
-  right: clamp(10px, .98vw, 20px);
-  top: clamp(10px, .98vw, 20px);
-  width: clamp(20px, 1.95vw, 40px);
-}
-
-@media (max-width: 760px), (orientation: portrait) {
-  .detail-dialog:not(.system-dialog)[open] {
-    transform: none;
-  }
-
-  .detail-dialog:not(.system-dialog) .dialog-copy {
-    padding: 28px 22px 22px;
-  }
-
-  .detail-dialog:not(.system-dialog) .dialog-copy h2 {
-    font-size: clamp(20px, 6vw, 32px);
-    margin-bottom: 16px;
-  }
-
-  .detail-dialog:not(.system-dialog) .dialog-quote {
-    font-size: clamp(14px, 4vw, 20px);
-    margin-bottom: 20px;
-  }
-
-  .detail-dialog:not(.system-dialog) .dialog-copy > p:last-child {
-    font-size: clamp(13px, 3.6vw, 18px);
-    line-height: 1.65;
-  }
-
-  .detail-dialog:not(.system-dialog) .dialog-close {
-    height: 24px;
-    right: 10px;
-    top: 10px;
-    width: 24px;
-  }
+  height: 3.6cqw;
+  right: 1.82cqw;
+  top: 1.82cqw;
+  width: 3.6cqw;
 }

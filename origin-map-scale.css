@@ -1,0 +1,154 @@
+/*
+ * Scale the approved 1920 × 960 origin-map composition as one unit.
+ * The tighter viewport edge determines the scale, so alternate landscape
+ * aspect ratios cannot stretch the map, labels, pointers, or beacons.
+ */
+#app[data-current-screen="origin-map"] {
+  --origin-offset-x: max(0px, calc((100vw - 200vh) / 2));
+  --origin-offset-y: max(0px, calc((100vh - 50vw) / 2));
+}
+
+@media (orientation: landscape) {
+  #app[data-current-screen="origin-map"] .masthead {
+    align-items: center;
+    box-sizing: border-box;
+    flex-wrap: nowrap;
+    gap: 0;
+    left: calc(var(--origin-offset-x) + min(4.55vw, 9.1vh));
+    padding: 0;
+    position: absolute;
+    right: calc(var(--origin-offset-x) + min(4.8vw, 9.6vh));
+    top: calc(var(--origin-offset-y) + min(2.9vw, 5.8vh));
+    width: auto;
+  }
+
+  #app[data-current-screen="origin-map"] .brand {
+    flex: 0 0 auto;
+    width: min(11.65vw, 23.3vh);
+  }
+
+  #app[data-current-screen="origin-map"] .main-nav {
+    flex: 0 1 auto;
+    flex-wrap: nowrap;
+    gap: min(1.85vw, 3.7vh);
+    min-width: 0;
+    width: auto;
+  }
+
+  #app[data-current-screen="origin-map"] .main-nav button {
+    font-size: min(1.55vw, 3.1vh);
+    padding: .36em 1.05em;
+    white-space: nowrap;
+  }
+
+  .map-screen .map-wrap {
+    container-type: inline-size;
+    left: 50%;
+    min-width: 0;
+    top: calc(var(--origin-offset-y) + min(10.425vw, 20.85vh));
+    width: min(72vw, 144vh);
+  }
+
+  .map-screen .map-wrap > img {
+    display: block;
+    height: auto;
+    width: 100%;
+  }
+
+  .map-screen .map-pin {
+    --beacon-size: 3.9167cqw;
+    --marker-gap: 1.9444cqw;
+    border-radius: .5833cqw;
+    box-shadow: 0 .625cqw 1.5972cqw rgba(0, 19, 74, .34);
+    font-size: 1.8611cqw;
+  }
+
+  .map-screen .map-pin::before {
+    border-left-width: .8611cqw;
+    border-right-width: .8611cqw;
+  }
+
+  .map-screen .faroe {
+    --marker-gap: 2.7569cqw;
+    height: 3.8611cqw;
+    width: 9.4722cqw;
+  }
+
+  .map-screen .faroe::before {
+    border-top-width: 1.1389cqw;
+  }
+
+  .map-screen .faroe::after {
+    top: calc(100% + .7986cqw);
+  }
+
+  .map-screen .norway {
+    --marker-gap: 2.8611cqw;
+    height: 3.7222cqw;
+    width: 10.3333cqw;
+  }
+
+  .map-screen .norway::before {
+    border-bottom-width: 1.4306cqw;
+  }
+
+  .map-screen .norway::after {
+    top: -4.8194cqw;
+  }
+
+  .map-screen .inland {
+    --marker-gap: 2.4583cqw;
+    height: 4.1528cqw;
+    width: 14.0556cqw;
+  }
+
+  .map-screen .inland::before {
+    border-top-width: 1cqw;
+  }
+
+  .map-screen .inland::after {
+    top: calc(100% + .5cqw);
+  }
+
+  .map-screen .ras {
+    --marker-gap: 2.8333cqw;
+    height: 4.1528cqw;
+    width: 15.9167cqw;
+  }
+
+  .map-screen .ras::before {
+    border-bottom-width: 1.2917cqw;
+  }
+
+  .map-screen .ras::after {
+    top: -4.7917cqw;
+  }
+
+  .map-screen .offshore {
+    --marker-gap: 2.7083cqw;
+    height: 4.1528cqw;
+    width: 10.9028cqw;
+  }
+
+  .map-screen .offshore::before {
+    border-bottom-width: 1.2222cqw;
+  }
+
+  .map-screen .offshore::after {
+    top: -4.6667cqw;
+  }
+
+  .map-screen .chile {
+    --marker-gap: 2.7778cqw;
+    height: 4.2917cqw;
+    width: 6.4722cqw;
+  }
+
+  .map-screen .chile::before {
+    border-top-width: 1.2222cqw;
+  }
+
+  .map-screen .chile::after {
+    top: calc(100% + .8194cqw);
+  }
+}
