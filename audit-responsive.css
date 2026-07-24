@@ -1,0 +1,226 @@
+/* 可持续性审计页：以 ui/17.png（2:1）为基准，并在窄屏改为可滚动的两列布局。 */
+
+.audit-screen {
+  align-content: start;
+  gap: 0;
+  justify-items: center;
+  min-height: 100svh;
+  padding: 18.35vh 0 4vh;
+}
+
+.audit-technologies,
+.audit-dimensions,
+.audit-detail {
+  max-width: none;
+  width: min(90.5vw, 184vh);
+}
+
+.audit-technologies {
+  display: grid;
+  gap: min(2.8vw, 5.3vh);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.audit-technologies button,
+.audit-technologies button[aria-pressed="true"] {
+  background: transparent;
+  border: 0;
+  filter: none;
+  min-width: 0;
+  padding: 0;
+  transform: none;
+}
+
+.audit-technologies img,
+.audit-technologies button[aria-pressed="true"] img {
+  display: block;
+  height: auto;
+  object-fit: contain;
+  width: 100%;
+}
+
+.audit-dimensions {
+  align-items: center;
+  display: grid;
+  gap: min(1.8vw, 3.4vh);
+  grid-template-columns: repeat(4, max-content);
+  justify-content: center;
+  margin-top: 3.15vh;
+}
+
+.audit-dimensions button {
+  align-items: center;
+  background: rgba(10, 75, 173, 0.9);
+  border: 0;
+  border-radius: 999px;
+  color: #d9f4ff;
+  display: inline-flex;
+  font-size: clamp(13px, 1.05vw, 37px);
+  gap: 0.5em;
+  line-height: 1;
+  min-height: 1.95em;
+  padding: 0.46em 0.9em;
+  white-space: nowrap;
+}
+
+.audit-dimensions button[aria-selected="true"] {
+  background: rgba(52, 128, 224, 0.96);
+  box-shadow: none;
+  color: #fff;
+}
+
+.audit-dimensions button i {
+  border-radius: 50%;
+  box-shadow: 0 0 0.35em currentColor;
+  flex: 0 0 auto;
+  height: 0.84em;
+  width: 0.84em;
+}
+
+.audit-detail {
+  align-content: start;
+  backdrop-filter: blur(15px) saturate(122%);
+  background:
+    linear-gradient(100deg, rgba(5, 71, 153, 0.74), rgba(21, 124, 197, 0.32)),
+    url("image/oceanBackground.png") center / cover;
+  border: 1px solid rgba(178, 235, 255, 0.62);
+  border-radius: clamp(18px, 1.3vw, 46px);
+  box-shadow: 0 16px 42px rgba(0, 15, 81, 0.3);
+  display: grid;
+  grid-template-rows: auto auto auto;
+  margin-top: 3.15vh;
+  min-height: 17.1vh;
+  padding: 2.05vh min(2.45vw, 4.9vh);
+}
+
+.audit-detail p {
+  margin: 0;
+}
+
+.audit-detail [data-audit-stars] {
+  display: flex;
+  gap: 0.22em;
+  line-height: 1;
+  margin: 0 0 0.65vh;
+}
+
+.audit-detail [data-audit-stars] i {
+  color: rgba(20, 69, 151, 0.75);
+  font-size: clamp(19px, 1.55vw, 55px);
+  font-style: normal;
+  line-height: 1;
+  text-shadow: 0 0 0.3em rgba(52, 122, 225, 0.28);
+}
+
+.audit-detail [data-audit-stars] i::before {
+  content: "★";
+}
+
+.audit-detail [data-audit-stars] i.is-filled {
+  color: #3c92ff;
+}
+
+.audit-detail h2 {
+  color: #ff22d5;
+  font-size: clamp(21px, 1.38vw, 49px);
+  font-weight: 500;
+  line-height: 1.28;
+  margin: 0 0 0.18em;
+}
+
+.audit-detail [data-audit-copy] {
+  color: #e5f4ff;
+  font-size: clamp(15px, 1.17vw, 42px);
+  line-height: 1.45;
+}
+
+@media (max-width: 900px), (orientation: portrait) {
+  body {
+    overflow: auto;
+  }
+
+  #app {
+    overflow: visible;
+  }
+
+  .audit-screen {
+    min-height: 100svh;
+    padding: max(124px, 15vh) clamp(18px, 5vw, 44px) 44px;
+  }
+
+  .audit-technologies,
+  .audit-dimensions,
+  .audit-detail {
+    width: min(100%, 760px);
+  }
+
+  .audit-technologies {
+    gap: clamp(12px, 3vw, 22px);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .audit-dimensions {
+    gap: 10px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 24px;
+  }
+
+  .audit-dimensions button {
+    font-size: clamp(12px, 2.6vw, 18px);
+    justify-content: flex-start;
+    min-width: 0;
+    white-space: normal;
+  }
+
+  .audit-detail {
+    border-radius: 22px;
+    margin-top: 24px;
+    min-height: 0;
+    padding: 24px clamp(20px, 5vw, 38px) 28px;
+  }
+
+  .audit-detail [data-audit-stars] {
+    margin-bottom: 8px;
+  }
+
+  .audit-detail [data-audit-stars] i {
+    font-size: clamp(20px, 4.2vw, 30px);
+  }
+
+  .audit-detail h2 {
+    font-size: clamp(20px, 4vw, 29px);
+  }
+
+  .audit-detail [data-audit-copy] {
+    font-size: clamp(14px, 2.8vw, 19px);
+  }
+}
+
+@media (max-width: 520px) {
+  .audit-screen {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .audit-technologies {
+    gap: 10px;
+  }
+
+  .audit-dimensions {
+    grid-template-columns: 1fr;
+  }
+
+  .audit-dimensions button {
+    justify-content: center;
+  }
+
+  .audit-detail {
+    padding: 21px 19px 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .audit-technologies button {
+    transition: none;
+  }
+}

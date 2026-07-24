@@ -78,7 +78,7 @@ const auditData = {
   },
 };
 
-const auditLabels = { disease: '病害与寄生虫防控', water: '水体污染与生态影响', space: '养殖空间与土地/海岸线占用', escape: '野生种群遗传污染' };
+const auditLabels = { disease: '病害与寄生虫防控', water: '水体污染与生态影响', space: '养殖空间与土地/海岸线占用', escape: '野生种群遗传污染（逃逸风险）' };
 
 function preloadDialogImages() {
   Object.values(dialogs).forEach(({ image: source }) => {
@@ -241,7 +241,7 @@ function updateAudit() {
   const [stars, copy] = technology[state.auditDimension];
   document.querySelectorAll('[data-audit-technology]').forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.auditTechnology === state.auditTechnology)));
   document.querySelectorAll('[data-audit]').forEach((button) => button.setAttribute('aria-selected', String(button.dataset.audit === state.auditDimension)));
-  auditPanel.querySelector('h2').textContent = `${technology.name} · ${auditLabels[state.auditDimension]}`;
+  auditPanel.querySelector('h2').textContent = `${technology.name}—${auditLabels[state.auditDimension]}`;
   auditStars.setAttribute('aria-label', `${stars.length} 星`);
   auditStars.querySelectorAll('i').forEach((star, index) => star.classList.toggle('is-filled', index < stars.length));
   auditPanel.querySelector('[data-audit-copy]').textContent = copy;

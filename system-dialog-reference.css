@@ -1,0 +1,105 @@
+﻿/* System detail dialog reference treatment (ui/12.png). */
+.detail-dialog.system-dialog[open] {
+  animation: none;
+  height: min(43.5vh, 770px);
+  max-height: min(43.5vh, 770px);
+  transform: none;
+  width: min(56.7vw, 2004px);
+}
+
+.detail-dialog.system-dialog .dialog-copy {
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  min-height: 0;
+  overflow: hidden;
+  padding: clamp(30px, 4.6vw, 164px) clamp(28px, 3.55vw, 128px);
+}
+
+.detail-dialog.system-dialog .dialog-copy h2 {
+  font-size: clamp(24px, 2vw, 66px);
+  line-height: 1.25;
+  margin: 0;
+}
+
+.detail-dialog.system-dialog .dialog-dots {
+  align-items: center;
+  display: flex;
+  gap: clamp(10px, 1vw, 18px);
+  justify-self: start;
+  left: auto;
+  margin: clamp(28px, 2.3vw, 82px) 0 clamp(18px, 1.4vw, 32px);
+  position: static;
+  top: auto;
+  z-index: auto;
+}
+
+.detail-dialog.system-dialog .dialog-dots i {
+  height: clamp(14px, 1vw, 29px);
+  width: clamp(14px, 1vw, 29px);
+}
+
+.detail-dialog.system-dialog .dialog-copy > p:last-child {
+  align-self: start;
+  font-size: clamp(15px, 1.16vw, 22px);
+  line-height: 1.9;
+  margin: 0;
+}
+
+.detail-dialog.system-dialog .dialog-close {
+  height: clamp(20px, 1.75vw, 64px);
+  right: clamp(10px, 1.2vw, 42px);
+  top: clamp(10px, 1.2vw, 42px);
+  width: clamp(20px, 1.75vw, 64px);
+}
+
+@media (max-width: 760px), (orientation: portrait) {
+  .detail-dialog.system-dialog[open] {
+    align-content: start;
+    grid-template-columns: 1fr;
+    height: fit-content;
+    max-height: 88svh;
+    overflow-y: auto;
+    transform: none;
+    width: min(92vw, 560px);
+  }
+
+  .detail-dialog.system-dialog .dialog-copy {
+    padding: 28px 22px 24px;
+  }
+
+  .detail-dialog.system-dialog .dialog-copy h2 {
+    font-size: clamp(22px, 6vw, 32px);
+  }
+
+  .detail-dialog.system-dialog .dialog-dots {
+    align-items: center;
+    gap: clamp(10px, 3vw, 16px);
+    left: auto;
+    margin: clamp(16px, 4vw, 20px) 0 clamp(16px, 4vw, 22px);
+    position: static;
+    top: auto;
+  }
+
+  .detail-dialog.system-dialog .dialog-dots i {
+    height: clamp(9px, 2.5vw, 14px);
+    width: clamp(9px, 2.5vw, 14px);
+  }
+
+  .detail-dialog.system-dialog .dialog-copy > p:last-child {
+    font-size: clamp(14px, 3.7vw, 18px);
+    line-height: 1.7;
+    margin: 0;
+  }
+
+  .detail-dialog.system-dialog .dialog-photo {
+    grid-column: 1;
+    grid-row: 1;
+    min-height: clamp(180px, 38vw, 260px);
+  }
+
+  .detail-dialog.system-dialog .dialog-copy {
+    grid-column: 1;
+    grid-row: 3;
+  }
+}
+
