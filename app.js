@@ -16,6 +16,7 @@ const raceButton = document.querySelector('[data-action="freshness"]');
 const raceScreen = document.querySelector('[data-screen="freshness"]');
 const blueprintCards = document.querySelector('.blueprint-cards');
 const freshnessDesignSize = Object.freeze({ width: 1920, height: 1080 });
+const journeyDesignSize = Object.freeze({ width: 2048, height: 1024 });
 let raceFlightTimers = [];
 
 const order = ['home', 'origin-intro', 'origin-map', 'system-intro', 'system', 'audit-intro', 'audit', 'future-intro', 'freshness', 'journey', 'china'];
@@ -82,12 +83,14 @@ const auditData = {
 
 const auditLabels = { disease: '病害与寄生虫防控', water: '水体污染与生态影响', space: '养殖空间与土地/海岸线占用', escape: '野生种群遗传污染（逃逸风险）' };
 
-function updateFreshnessScale() {
+function updateScreenScales() {
   const viewport = window.visualViewport;
   const width = viewport?.width || window.innerWidth;
   const height = viewport?.height || window.innerHeight;
-  const scale = Math.min(width / freshnessDesignSize.width, height / freshnessDesignSize.height);
-  app.style.setProperty('--freshness-scale', String(Math.max(scale, 0.01)));
+  const freshnessScale = Math.min(width / freshnessDesignSize.width, height / freshnessDesignSize.height);
+  const journeyScale = Math.min(width / journeyDesignSize.width, height / journeyDesignSize.height);
+  app.style.setProperty('--freshness-scale', String(Math.max(freshnessScale, 0.01)));
+  app.style.setProperty('--journey-scale', String(Math.max(journeyScale, 0.01)));
 }
 
 function preloadDialogImages() {
@@ -325,7 +328,16 @@ function advanceFreshness() {
 function selectJourney(key) {
   if (!journeyOrder.includes(key)) return;
   state.journey = key;
-  document.querySelectorAll('[data-journey-stage]').forEach((stage) => { stage.hidden = stage.dataset.journeyStage !== key; });
+  const index = journeyOrder.indexOf(key);
+  const page = Math.floor(index / 3);
+  const pageIndex = index % 3;
+  const stage = document.querySelector('[data-journey-viewport]');
+  stage.dataset.journeyPage = String(page);
+  stage.style.setProperty('--journey-progress', `${((pageIndex + 0.5) / 3) * 100}%`);
+  document.querySelectorAll('[data-journey-card]').forEach((card) => {
+    const cardIndex = journeyOrder.indexOf(card.dataset.journeyCard);
+    card.hidden = Math.floor(cardIndex / 3) !== page;
+  });
   document.querySelectorAll('[data-journey]').forEach((button) => button.setAttribute('aria-selected', String(button.dataset.journey === key)));
   publishPresentationState();
 }
@@ -428,7 +440,10 @@ document.addEventListener('click', (event) => {
   if (journey) { selectJourney(journey.dataset.journey); return; }
   const action = event.target.closest('[data-action]');
   if (!action) return;
-  if (action.dataset.action === 'next') nextSection();
+  if (action.dataset.action === 'next') {
+    if (state.section === 'journey') stepJourney(1);
+    else nextSection();
+  }
   if (action.dataset.action === 'close-dialog') closeDialog();
   if (action.dataset.action === 'freshness') advanceFreshness();
   if (action.dataset.action === 'blueprint') toggleBlueprint();
@@ -479,9 +494,9 @@ document.addEventListener('keydown', (event) => {
   if (event.key === 'ArrowLeft') { event.preventDefault(); nextPage(-1); }
 });
 window.addEventListener('hashchange', () => showSection(location.hash.slice(1) || 'home'));
-window.addEventListener('resize', updateFreshnessScale, { passive: true });
-window.visualViewport?.addEventListener('resize', updateFreshnessScale, { passive: true });
-updateFreshnessScale();
+window.addEventListener('resize', updateScreenScales, { passive: true });
+window.visualViewport?.addEventListener('resize', updateScreenScales, { passive: true });
+updateScreenScales();
 showSection(location.hash.slice(1) || 'home');
 updateAudit();
 selectJourney('egg');

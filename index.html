@@ -157,22 +157,43 @@
       </section>
 
       <section class="screen journey-screen" data-screen="journey" aria-labelledby="journey-title" hidden>
-        <h2 id="journey-title">以三文鱼“从卵到店”的完整旅程，定义中国智造鲜食的新标准</h2>
-        <div class="journey-stage" data-journey-stage="egg"><span class="egg-shape" aria-hidden="true"></span><strong>鱼卵孵化</strong><p>在模拟自然环境的淡水培育基地里，三文鱼苗破卵而出。</p></div>
-        <div class="journey-stage" data-journey-stage="grow" hidden><span class="fish-shape" aria-hidden="true"></span><strong>幼苗培育</strong><p>孵化后的鱼苗被转入更大的淡水池，喂食高营养开口料，为海水驯化做好准备。</p></div>
-        <div class="journey-stage" data-journey-stage="smolt" hidden><span class="smolt-shape" aria-hidden="true"></span><strong>海水盐化</strong><p>鱼苗被转移至盐化基地，经过渐进式盐度调节，逐步适应海水环境，为未来的远航做好准备。</p></div>
-        <div class="journey-stage" data-journey-stage="vessel" hidden><span class="ship-shape" aria-hidden="true"></span><strong>深远海船养</strong><p>盐化后的鱼苗登上“苏海1号”，进入游弋式舱养模式。工船常年追寻适宜水温，从陆基孵化到长成商品鱼历时近2年。</p></div>
-        <div class="journey-stage" data-journey-stage="harvest" hidden><span class="harvest-shape" aria-hidden="true"></span><strong>出鱼与初加工</strong><p>肥美的成鱼起捕后即刻在船上完成初加工，当日便可转运至岸基精深加工厂。</p></div>
-        <div class="journey-stage" data-journey-stage="distribution" hidden><span class="distribution-shape" aria-hidden="true"></span><strong>精深加工与分销</strong><p>刺身、鱼排、烟熏三文鱼等精深加工产品通过冷链网络分销全国，走完从鱼卵到餐桌的完整旅程。</p></div>
-        <div class="journey-progress" role="tablist" aria-label="生命旅程进度">
-          <button type="button" data-journey="egg" aria-selected="true"><i></i><span>鱼卵孵化</span></button>
-          <button type="button" data-journey="grow" aria-selected="false"><i></i><span>幼苗培育</span></button>
-          <button type="button" data-journey="smolt" aria-selected="false"><i></i><span>海水盐化</span></button>
-          <button type="button" data-journey="vessel" aria-selected="false"><i></i><span>深远海船养</span></button>
-          <button type="button" data-journey="harvest" aria-selected="false"><i></i><span>出鱼与初加工</span></button>
-          <button type="button" data-journey="distribution" aria-selected="false"><i></i><span>精深加工与分销</span></button>
+        <div class="journey-canvas">
+          <h2 id="journey-title">以三文鱼“从卵到店”的完整旅程，定义中国智造鲜食的新标准</h2>
+          <div class="journey-stage" data-journey-viewport role="tablist" aria-label="从鱼卵到餐桌的生命旅程">
+            <span class="journey-line" aria-hidden="true"><i></i></span>
+            <article class="journey-card" data-journey-card="egg" data-journey-stage="egg">
+              <div class="journey-animation" aria-hidden="true">简笔动画</div>
+              <button type="button" role="tab" data-journey="egg" aria-selected="true" aria-controls="journey-copy-egg" aria-label="鱼卵孵化"><i></i></button>
+              <div class="journey-copy" id="journey-copy-egg"><h3>鱼卵孵化</h3><p>在模拟自然环境的淡水培育基地里，三文鱼苗破卵而出。</p></div>
+            </article>
+            <article class="journey-card" data-journey-card="grow" data-journey-stage="grow">
+              <div class="journey-animation" aria-hidden="true">简笔动画</div>
+              <button type="button" role="tab" data-journey="grow" aria-selected="false" aria-controls="journey-copy-grow" aria-label="幼苗培育"><i></i></button>
+              <div class="journey-copy" id="journey-copy-grow"><h3>幼苗培育</h3><p>孵化后的鱼苗被转入更大的淡水池，喂食高营养开口料，为海水驯化做好准备。</p></div>
+            </article>
+            <article class="journey-card" data-journey-card="smolt" data-journey-stage="smolt">
+              <div class="journey-animation" aria-hidden="true">简笔动画</div>
+              <button type="button" role="tab" data-journey="smolt" aria-selected="false" aria-controls="journey-copy-smolt" aria-label="海水盐化"><i></i></button>
+              <div class="journey-copy" id="journey-copy-smolt"><h3>海水盐化</h3><p>鱼苗被转移至盐化基地，经过渐进式盐度调节，逐步适应海水环境，为未来的远航做好准备。</p></div>
+            </article>
+            <article class="journey-card" data-journey-card="vessel" data-journey-stage="vessel" hidden>
+              <div class="journey-animation" aria-hidden="true">简笔动画</div>
+              <button type="button" role="tab" data-journey="vessel" aria-selected="false" aria-controls="journey-copy-vessel" aria-label="深远海船养"><i></i></button>
+              <div class="journey-copy" id="journey-copy-vessel"><h3>深远海船养</h3><p>盐化后的鱼苗登上“苏海1号”，被转运至辽阔的深远海，进入游弋式舱养模式。工船常年根据水温变化选择适宜海域锚泊作业。鱼群从陆基孵化，到在船上长大至商品鱼标准，历时近2年，即将迎来收获。</p></div>
+            </article>
+            <article class="journey-card" data-journey-card="harvest" data-journey-stage="harvest" hidden>
+              <div class="journey-animation" aria-hidden="true">简笔动画</div>
+              <button type="button" role="tab" data-journey="harvest" aria-selected="false" aria-controls="journey-copy-harvest" aria-label="出鱼与初加工"><i></i></button>
+              <div class="journey-copy" id="journey-copy-harvest"><h3>出鱼与初加工</h3><p>肥美的成鱼迎来起捕后即刻在船上完成初加工，当日便可转运至岸基精深加工厂。</p></div>
+            </article>
+            <article class="journey-card" data-journey-card="distribution" data-journey-stage="distribution" hidden>
+              <div class="journey-animation" aria-hidden="true">简笔动画</div>
+              <button type="button" role="tab" data-journey="distribution" aria-selected="false" aria-controls="journey-copy-distribution" aria-label="精深加工与分销"><i></i></button>
+              <div class="journey-copy" id="journey-copy-distribution"><h3>精深加工与分销</h3><p>刺身、鱼排、烟熏三文鱼等精深加工产品通过冷链网络分销全国，走完从鱼卵到餐桌的完整旅程。</p></div>
+            </article>
+          </div>
+          <button class="page-next journey-next" type="button" data-action="next" aria-label="下一个旅程阶段"><span>›</span></button>
         </div>
-        <button class="page-next" type="button" data-action="next" aria-label="进入中国方案页"><span>›</span></button>
       </section>
 
       <section class="screen china-screen" data-screen="china" aria-labelledby="china-title" hidden>
